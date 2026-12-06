@@ -1,0 +1,1363 @@
+2026-12-05 22:05:19,193 | INFO | nexus.mcp_servers.hub | GitHub MCP disabled (set GITHUB_PERSONAL_ACCESS_TOKEN to enable)
+2026-12-05 23:02:27,709 | INFO | nexus.mcp_servers.hub | GitHub MCP disabled (set GITHUB_PERSONAL_ACCESS_TOKEN to enable)
+2026-12-05 23:02:28,238 | ERROR | openai.agents | Failed to connect MCP server
+2026-12-05 23:02:31,188 | ERROR | nexus.mcp_servers.hub | MCP server custom failed to connect: unhandled errors in a TaskGroup (1 sub-exception)
+2026-12-05 23:02:31,188 | INFO | nexus.mcp_servers.hub | MCP servers active: filesystem, web_search, database
+2026-12-05 23:03:21,874 | DEBUG | nexus.orchestrator.hooks | agent start: Orchestrator
+2026-12-05 23:03:22,372 | DEBUG | httpcore2.connection | connect_tcp.started host='api.openai.com' port=443 local_address=None timeout=5.0 socket_options=None
+2026-12-05 23:03:22,500 | DEBUG | httpcore2.connection | connect_tcp.complete return_value=<httpcore2._backends.anyio.AnyIOStream object at 0x000001ED7B7C3D70>
+2026-12-05 23:03:22,500 | DEBUG | httpcore2.connection | start_tls.started ssl_context=<truststore._api.SSLContext object at 0x000001ED7B5D12D0> server_hostname='api.openai.com' timeout=5.0
+2026-12-05 23:03:22,727 | DEBUG | httpcore2.connection | start_tls.complete return_value=<httpcore2._backends.anyio.AnyIOStream object at 0x000001ED7B5595B0>
+2026-12-05 23:03:22,727 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-05 23:03:22,727 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-05 23:03:22,727 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-05 23:03:22,727 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-05 23:03:22,727 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-05 23:03:26,906 | DEBUG | httpcore2.connection | connect_tcp.started host='api.openai.com' port=443 local_address=None timeout=5.0 socket_options=None
+2026-12-05 23:03:27,497 | DEBUG | httpcore2.connection | connect_tcp.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x000001ED7B7CD010>
+2026-12-05 23:03:27,498 | DEBUG | httpcore2.connection | start_tls.started ssl_context=<truststore._api.SSLContext object at 0x000001ED72FD39D0> server_hostname='api.openai.com' timeout=5.0
+2026-12-05 23:03:27,498 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 429, b'Too Many Requests', [(b'Date', b'Sat, 05 Dec 2026 18:03:25 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'262'), (b'Connection', b'keep-alive'), (b'CF-Ray', b'a654f799eb73d95a-SIN'), (b'CF-Cache-Status', b'DYNAMIC'), (b'Server', b'cloudflare'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'access-control-expose-headers', b'X-Request-ID, Server-Timing-Total, X-OpenAI-Inference-Capacity-Reason'), (b'access-control-expose-headers', b'CF-Ray'), (b'Access-Control-Expose-Headers', b'CF-Ray'), (b'openai-organization', b'user-e2rkxolbdw0jew2rmscunkma'), (b'openai-processing-ms', b'1012'), (b'openai-project', b'proj_SBH215AsQ3FJ6Wg4F3Imk40l'), (b'openai-version', b'2020-10-01'), (b'x-request-id', b'req_0f60d033ac9b45a19d6d07f615f2c183'), (b'set-cookie', b'__cf_bm=sKaAG7FVs_RfiywUOA5NQ7F6w41SGljdw.ie8Q.mRfU-1796493802.5485194-1.0.1.1-fOlTABgVzKUE1FqJaKWRV0_A1YzioKNi7ttDzogOaUTpgX4mqkKydrXi36j.VO1UycTYGkOw470z6WhVSQjcAq7ZMufkRLa4XDR5jfj9DIZUuJaugBx4g2gSPojsBQuw; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=api.openai.com; Expires=Sat, 05 Dec 2026 18:33:25 GMT'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-05 23:03:27,503 | INFO | httpx2 | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 429 Too Many Requests"
+2026-12-05 23:03:27,503 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-05 23:03:27,503 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-05 23:03:27,503 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-05 23:03:27,503 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-05 23:03:27,810 | DEBUG | httpcore2.connection | start_tls.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x000001ED7B5F69C0>
+2026-12-05 23:03:27,810 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-05 23:03:27,810 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-05 23:03:27,810 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-05 23:03:27,810 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-05 23:03:27,810 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-05 23:03:27,969 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-05 23:03:27,969 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-05 23:03:27,969 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-05 23:03:27,969 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-05 23:03:27,969 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-05 23:03:28,402 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 429, b'Too Many Requests', [(b'Date', b'Sat, 05 Dec 2026 18:03:28 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'262'), (b'Connection', b'keep-alive'), (b'CF-Ray', b'a654f7bacfb1d95a-SIN'), (b'CF-Cache-Status', b'DYNAMIC'), (b'Server', b'cloudflare'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'access-control-expose-headers', b'X-Request-ID, Server-Timing-Total, X-OpenAI-Inference-Capacity-Reason'), (b'access-control-expose-headers', b'CF-Ray'), (b'Access-Control-Expose-Headers', b'CF-Ray'), (b'openai-organization', b'user-e2rkxolbdw0jew2rmscunkma'), (b'openai-processing-ms', b'212'), (b'openai-project', b'proj_SBH215AsQ3FJ6Wg4F3Imk40l'), (b'openai-version', b'2020-10-01'), (b'x-request-id', b'req_83c501ea8b0a4b1a9466a0985e233d51'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-05 23:03:28,402 | INFO | httpx2 | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 429 Too Many Requests"
+2026-12-05 23:03:28,402 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-05 23:03:28,402 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-05 23:03:28,410 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-05 23:03:28,410 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-05 23:03:29,003 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 204, b'No Content', [(b'Date', b'Sat, 05 Dec 2026 18:03:28 GMT'), (b'Connection', b'keep-alive'), (b'Server', b'cloudflare'), (b'x-request-id', b'req_dcf8e15aee1e4ceebfaa5a48b93a2e87'), (b'openai-processing-ms', b'383'), (b'openai-version', b'2020-10-01'), (b'openai-organization', b'user-e2rkxolbdw0jew2rmscunkma'), (b'openai-project', b'proj_SBH215AsQ3FJ6Wg4F3Imk40l'), (b'x-openai-proxy-wasm', b'v0.1'), (b'access-control-expose-headers', b'X-Request-ID'), (b'Access-Control-Expose-Headers', b'CF-Ray'), (b'cf-cache-status', b'DYNAMIC'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'set-cookie', b'__cf_bm=pVFvIODHyvFynhv3WkL2VG4k3sjmlSXAkiqpAdx.9Ls-1796493807.6487606-1.0.1.1-Fk1i7rPqt2QdFjfsPUFbd0tJuIVUkdDRlSTqc2KfHJK2cvy8djkunqEBVW_fEvsjFqWD4i3FBBP58kJftXzl62Eb1ASvEebp2bWqLVHlX_WfIDZxnti543W7Jy6uMHGA; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=api.openai.com; Expires=Sat, 05 Dec 2026 18:33:28 GMT'), (b'CF-RAY', b'a654f7b9c97f5fbc-SIN'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-05 23:03:29,003 | INFO | httpx2 | HTTP Request: POST https://api.openai.com/v1/traces/ingest "HTTP/1.1 204 No Content"
+2026-12-05 23:03:29,003 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-05 23:03:29,008 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-05 23:03:29,008 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-05 23:03:29,008 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-05 23:03:29,201 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-05 23:03:29,201 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-05 23:03:29,201 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-05 23:03:29,201 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-05 23:03:29,201 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-05 23:03:30,802 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 429, b'Too Many Requests', [(b'Date', b'Sat, 05 Dec 2026 18:03:29 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'262'), (b'Connection', b'keep-alive'), (b'CF-Ray', b'a654f7c25c00d95a-SIN'), (b'CF-Cache-Status', b'DYNAMIC'), (b'Server', b'cloudflare'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'access-control-expose-headers', b'X-Request-ID, Server-Timing-Total, X-OpenAI-Inference-Capacity-Reason'), (b'access-control-expose-headers', b'CF-Ray'), (b'Access-Control-Expose-Headers', b'CF-Ray'), (b'openai-organization', b'user-e2rkxolbdw0jew2rmscunkma'), (b'openai-processing-ms', b'153'), (b'openai-project', b'proj_SBH215AsQ3FJ6Wg4F3Imk40l'), (b'openai-version', b'2020-10-01'), (b'x-request-id', b'req_ab099533ca08475480cbf73bd6db350a'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-05 23:03:30,802 | INFO | httpx2 | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 429 Too Many Requests"
+2026-12-05 23:03:30,802 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-05 23:03:30,804 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-05 23:03:30,804 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-05 23:03:30,804 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-05 23:03:30,804 | ERROR | openai.agents | Error getting response
+2026-12-05 23:03:31,775 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-05 23:03:31,783 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-05 23:03:31,784 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-05 23:03:31,784 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-05 23:03:31,784 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-05 23:03:32,625 | ERROR | openai.agents | Failed to connect MCP server
+2026-12-05 23:03:34,057 | DEBUG | httpcore2.connection | close.started
+2026-12-05 23:03:34,057 | DEBUG | httpcore2.connection | close.complete
+2026-12-05 23:03:34,057 | DEBUG | httpcore2.connection | connect_tcp.started host='api.openai.com' port=443 local_address=None timeout=5.0 socket_options=None
+2026-12-05 23:03:34,650 | ERROR | openai.agents | Failed to connect MCP server
+2026-12-05 23:03:34,921 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 429, b'Too Many Requests', [(b'Date', b'Sat, 05 Dec 2026 18:03:33 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'262'), (b'Connection', b'keep-alive'), (b'CF-Ray', b'a654f7d27f68d95a-SIN'), (b'CF-Cache-Status', b'DYNAMIC'), (b'Server', b'cloudflare'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'access-control-expose-headers', b'X-Request-ID, Server-Timing-Total, X-OpenAI-Inference-Capacity-Reason'), (b'access-control-expose-headers', b'CF-Ray'), (b'Access-Control-Expose-Headers', b'CF-Ray'), (b'openai-organization', b'user-e2rkxolbdw0jew2rmscunkma'), (b'openai-processing-ms', b'195'), (b'openai-project', b'proj_SBH215AsQ3FJ6Wg4F3Imk40l'), (b'openai-version', b'2020-10-01'), (b'x-request-id', b'req_e200ab5e8705465bab2ba90c518b8992'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-05 23:03:34,921 | INFO | httpx2 | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 429 Too Many Requests"
+2026-12-05 23:03:34,921 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-05 23:03:34,921 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-05 23:03:34,921 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-05 23:03:34,921 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-05 23:03:34,929 | ERROR | openai.agents | Error getting response
+2026-12-05 23:03:35,553 | DEBUG | httpcore2.connection | connect_tcp.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x000001ED7B7CF500>
+2026-12-05 23:03:35,553 | DEBUG | httpcore2.connection | start_tls.started ssl_context=<truststore._api.SSLContext object at 0x000001ED72FD39D0> server_hostname='api.openai.com' timeout=5.0
+2026-12-05 23:03:36,001 | DEBUG | httpcore2.connection | start_tls.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x000001ED7B7CF080>
+2026-12-05 23:03:36,001 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-05 23:03:36,001 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-05 23:03:36,001 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-05 23:03:36,001 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-05 23:03:36,001 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-05 23:03:36,835 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-05 23:03:36,835 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-05 23:03:36,835 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-05 23:03:36,835 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-05 23:03:36,835 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-05 23:03:38,379 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 204, b'No Content', [(b'Date', b'Sat, 05 Dec 2026 18:03:37 GMT'), (b'Connection', b'keep-alive'), (b'Server', b'cloudflare'), (b'x-request-id', b'req_1d08514f3c1d43909a0288198dc01bf1'), (b'openai-processing-ms', b'883'), (b'openai-version', b'2020-10-01'), (b'openai-organization', b'user-e2rkxolbdw0jew2rmscunkma'), (b'openai-project', b'proj_SBH215AsQ3FJ6Wg4F3Imk40l'), (b'x-openai-proxy-wasm', b'v0.1'), (b'access-control-expose-headers', b'X-Request-ID'), (b'Access-Control-Expose-Headers', b'CF-Ray'), (b'cf-cache-status', b'DYNAMIC'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'CF-RAY', b'a654f7ecea4a068b-SIN'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-05 23:03:38,379 | INFO | httpx2 | HTTP Request: POST https://api.openai.com/v1/traces/ingest "HTTP/1.1 204 No Content"
+2026-12-05 23:03:38,379 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-05 23:03:38,379 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-05 23:03:38,379 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-05 23:03:38,379 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-05 23:03:38,379 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-05 23:03:38,379 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-05 23:03:38,379 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-05 23:03:38,379 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-05 23:03:38,379 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-05 23:03:40,502 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 204, b'No Content', [(b'Date', b'Sat, 05 Dec 2026 18:03:38 GMT'), (b'Connection', b'keep-alive'), (b'Server', b'cloudflare'), (b'x-request-id', b'req_c502136c091f4ede8e62704c227eb9d0'), (b'openai-processing-ms', b'97'), (b'openai-version', b'2020-10-01'), (b'openai-organization', b'user-e2rkxolbdw0jew2rmscunkma'), (b'openai-project', b'proj_SBH215AsQ3FJ6Wg4F3Imk40l'), (b'x-openai-proxy-wasm', b'v0.1'), (b'access-control-expose-headers', b'X-Request-ID'), (b'Access-Control-Expose-Headers', b'CF-Ray'), (b'cf-cache-status', b'DYNAMIC'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'CF-RAY', b'a654f7fbcb1f068b-SIN'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-05 23:03:40,510 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 429, b'Too Many Requests', [(b'Date', b'Sat, 05 Dec 2026 18:03:38 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'262'), (b'Connection', b'keep-alive'), (b'CF-Ray', b'a654f7f21dbfd95a-SIN'), (b'CF-Cache-Status', b'DYNAMIC'), (b'Server', b'cloudflare'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'access-control-expose-headers', b'X-Request-ID, Server-Timing-Total, X-OpenAI-Inference-Capacity-Reason'), (b'access-control-expose-headers', b'CF-Ray'), (b'Access-Control-Expose-Headers', b'CF-Ray'), (b'openai-organization', b'user-e2rkxolbdw0jew2rmscunkma'), (b'openai-processing-ms', b'146'), (b'openai-project', b'proj_SBH215AsQ3FJ6Wg4F3Imk40l'), (b'openai-version', b'2020-10-01'), (b'x-request-id', b'req_4c2d2b20069845a2a231e9735988140d'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-05 23:03:40,510 | INFO | httpx2 | HTTP Request: POST https://api.openai.com/v1/traces/ingest "HTTP/1.1 204 No Content"
+2026-12-05 23:03:40,510 | INFO | httpx2 | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 429 Too Many Requests"
+2026-12-05 23:03:40,510 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-05 23:03:40,518 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-05 23:03:40,518 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-05 23:03:40,520 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-05 23:03:40,520 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-05 23:03:40,520 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-05 23:03:40,520 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-05 23:03:40,520 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-05 23:03:40,520 | ERROR | openai.agents | Error getting response
+2026-12-05 23:03:44,930 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-05 23:03:44,930 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-05 23:03:44,930 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-05 23:03:44,936 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-05 23:03:44,936 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-05 23:03:45,554 | DEBUG | httpcore2.connection | close.started
+2026-12-05 23:03:45,554 | DEBUG | httpcore2.connection | close.complete
+2026-12-05 23:03:45,554 | DEBUG | httpcore2.connection | connect_tcp.started host='api.openai.com' port=443 local_address=None timeout=5.0 socket_options=None
+2026-12-05 23:03:47,202 | DEBUG | httpcore2.connection | connect_tcp.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x000001ED7B7CFD70>
+2026-12-05 23:03:47,202 | DEBUG | httpcore2.connection | start_tls.started ssl_context=<truststore._api.SSLContext object at 0x000001ED72FD39D0> server_hostname='api.openai.com' timeout=5.0
+2026-12-05 23:03:47,694 | DEBUG | httpcore2.connection | start_tls.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x000001ED7B7CF110>
+2026-12-05 23:03:47,694 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-05 23:03:47,694 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-05 23:03:47,694 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-05 23:03:47,694 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-05 23:03:47,694 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-05 23:03:48,619 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 429, b'Too Many Requests', [(b'Date', b'Sat, 05 Dec 2026 18:03:45 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'262'), (b'Connection', b'keep-alive'), (b'CF-Ray', b'a654f824afcbd95a-SIN'), (b'CF-Cache-Status', b'DYNAMIC'), (b'Server', b'cloudflare'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'access-control-expose-headers', b'X-Request-ID, Server-Timing-Total, X-OpenAI-Inference-Capacity-Reason'), (b'access-control-expose-headers', b'CF-Ray'), (b'Access-Control-Expose-Headers', b'CF-Ray'), (b'openai-organization', b'user-e2rkxolbdw0jew2rmscunkma'), (b'openai-processing-ms', b'165'), (b'openai-project', b'proj_SBH215AsQ3FJ6Wg4F3Imk40l'), (b'openai-version', b'2020-10-01'), (b'x-request-id', b'req_da3d0fa29a5346d4872f0d14964d4e43'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-05 23:03:48,619 | INFO | httpx2 | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 429 Too Many Requests"
+2026-12-05 23:03:48,619 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-05 23:03:48,619 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-05 23:03:48,619 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-05 23:03:48,619 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-05 23:03:48,619 | ERROR | openai.agents | Error getting response
+2026-12-05 23:03:48,679 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 204, b'No Content', [(b'Date', b'Sat, 05 Dec 2026 18:03:48 GMT'), (b'Connection', b'keep-alive'), (b'Server', b'cloudflare'), (b'x-request-id', b'req_b13fa48505014fe6a1ee818279d0200e'), (b'openai-processing-ms', b'103'), (b'openai-version', b'2020-10-01'), (b'openai-organization', b'user-e2rkxolbdw0jew2rmscunkma'), (b'openai-project', b'proj_SBH215AsQ3FJ6Wg4F3Imk40l'), (b'x-openai-proxy-wasm', b'v0.1'), (b'access-control-expose-headers', b'X-Request-ID'), (b'Access-Control-Expose-Headers', b'CF-Ray'), (b'cf-cache-status', b'DYNAMIC'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'CF-RAY', b'a654f8360dbe74da-PMO'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-05 23:03:48,627 | ERROR | nexus.orchestrator.system | task 1 failed
+Traceback (most recent call last):
+  File "E:\nexusai\nexus\orchestrator\system.py", line 78, in run_task
+    result = await run_with_approvals(self.team.orchestrator, request, ctx=ctx, approval=self.approval,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\nexus\orchestrator\runner.py", line 21, in run_with_approvals
+    result = await Runner.run(agent, input, context=ctx, hooks=hooks, session=session, max_turns=max_turns)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\run.py", line 355, in run
+    return await runner.run(
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\run.py", line 622, in run
+    return await self._run_impl(starting_agent, input, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\run.py", line 1943, in _run_impl
+    turn_result = await model_task
+                  ^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\run_internal\run_loop.py", line 986, in preserve_tool_task_cancellation
+    return await awaitable
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\run_internal\run_loop.py", line 3052, in run_single_turn
+    new_response = await get_new_response(
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\run_internal\run_loop.py", line 3234, in get_new_response
+    new_response = await get_response_with_retry(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\run_internal\model_retry.py", line 637, in get_response_with_retry
+    response = await _await_model_attempt(get_response(), timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\run_internal\model_retry.py", line 305, in _await_model_attempt
+    return await awaitable
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\models\openai_responses.py", line 631, in get_response
+    response = await self._fetch_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\models\openai_responses.py", line 915, in _fetch_response
+    response = await client.responses.create(**create_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\openai\resources\responses\responses.py", line 3441, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\openai\_base_client.py", line 2090, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\openai\_base_client.py", line 1875, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
+2026-12-05 23:03:48,680 | INFO | httpx2 | HTTP Request: POST https://api.openai.com/v1/traces/ingest "HTTP/1.1 204 No Content"
+2026-12-05 23:03:49,077 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-05 23:03:49,077 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-05 23:03:49,077 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-05 23:03:49,077 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-05 23:03:49,077 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-05 23:03:49,077 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-05 23:03:49,077 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-05 23:03:49,077 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-05 23:03:49,077 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-05 23:03:52,264 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 204, b'No Content', [(b'Date', b'Sat, 05 Dec 2026 18:03:50 GMT'), (b'Connection', b'keep-alive'), (b'Server', b'cloudflare'), (b'x-request-id', b'req_ff1635a832fc463f8d6e62514fc49884'), (b'openai-processing-ms', b'504'), (b'openai-version', b'2020-10-01'), (b'openai-organization', b'user-e2rkxolbdw0jew2rmscunkma'), (b'openai-project', b'proj_SBH215AsQ3FJ6Wg4F3Imk40l'), (b'x-openai-proxy-wasm', b'v0.1'), (b'access-control-expose-headers', b'X-Request-ID'), (b'Access-Control-Expose-Headers', b'CF-Ray'), (b'cf-cache-status', b'DYNAMIC'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'CF-RAY', b'a654f83eed2f74da-PMO'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-05 23:03:52,264 | INFO | httpx2 | HTTP Request: POST https://api.openai.com/v1/traces/ingest "HTTP/1.1 204 No Content"
+2026-12-05 23:03:52,264 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-05 23:03:52,264 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-05 23:03:52,264 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-05 23:03:52,264 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 00:49:51,664 | INFO | nexus.mcp_servers.hub | GitHub MCP disabled (set GITHUB_PERSONAL_ACCESS_TOKEN to enable)
+2026-12-06 00:49:52,780 | ERROR | openai.agents | Failed to connect MCP server
+2026-12-06 00:49:55,898 | ERROR | nexus.mcp_servers.hub | MCP server custom failed to connect: unhandled errors in a TaskGroup (1 sub-exception)
+2026-12-06 00:49:55,898 | INFO | nexus.mcp_servers.hub | MCP servers active: filesystem, web_search, database
+2026-12-06 00:55:40,732 | DEBUG | httpcore2.connection | connect_tcp.started host='api.openai.com' port=443 local_address=None timeout=5.0 socket_options=None
+2026-12-06 00:55:40,781 | DEBUG | nexus.orchestrator.hooks | agent start: Orchestrator
+2026-12-06 00:55:41,850 | DEBUG | httpcore2.connection | connect_tcp.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x0000028FCD139490>
+2026-12-06 00:55:41,867 | DEBUG | httpcore2.connection | start_tls.started ssl_context=<truststore._api.SSLContext object at 0x0000028FC4BB82D0> server_hostname='api.openai.com' timeout=5.0
+2026-12-06 00:55:42,184 | DEBUG | httpcore2.connection | start_tls.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x0000028FCD1E43E0>
+2026-12-06 00:55:42,184 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 00:55:42,197 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 00:55:42,197 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-06 00:55:42,214 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 00:55:42,248 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 00:55:43,597 | DEBUG | httpcore2.connection | connect_tcp.started host='api.openai.com' port=443 local_address=None timeout=5.0 socket_options=None
+2026-12-06 00:55:45,714 | DEBUG | httpcore2.connection | connect_tcp.complete return_value=<httpcore2._backends.anyio.AnyIOStream object at 0x0000028FCD714140>
+2026-12-06 00:55:45,714 | DEBUG | httpcore2.connection | start_tls.started ssl_context=<truststore._api.SSLContext object at 0x0000028FCD1D37D0> server_hostname='api.openai.com' timeout=5.0
+2026-12-06 00:55:45,847 | DEBUG | httpcore2.connection | start_tls.complete return_value=<httpcore2._backends.anyio.AnyIOStream object at 0x0000028FCC640350>
+2026-12-06 00:55:45,850 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 00:55:45,850 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 00:55:45,850 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-06 00:55:45,850 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 00:55:45,850 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 00:55:48,631 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 204, b'No Content', [(b'Date', b'Sat, 05 Dec 2026 19:55:42 GMT'), (b'Connection', b'keep-alive'), (b'Server', b'cloudflare'), (b'x-request-id', b'req_744cf7bd9d864186beb47113555821dd'), (b'openai-processing-ms', b'477'), (b'openai-version', b'2020-10-01'), (b'openai-organization', b'user-e2rkxolbdw0jew2rmscunkma'), (b'openai-project', b'proj_SBH215AsQ3FJ6Wg4F3Imk40l'), (b'x-openai-proxy-wasm', b'v0.1'), (b'access-control-expose-headers', b'X-Request-ID'), (b'Access-Control-Expose-Headers', b'CF-Ray'), (b'cf-cache-status', b'DYNAMIC'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'set-cookie', b'__cf_bm=j5igKy61ODKWWx_vJBlyq9Yv5qb80RZ7Iveb6uf_7q0-1796500541.5044513-1.0.1.1-4b7uZbBh45PsuV.YGWC98x_gfuU9_VWdFqOEj9CDq0MGr2jz0F3FW_uWRjkVu47vuzFn53i87flUETtIa1PS0mgvjgCb5kaDJYIdoeRI58bbHVXhMTklk_da8kLJ..ST; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=api.openai.com; Expires=Sat, 05 Dec 2026 20:25:42 GMT'), (b'CF-RAY', b'a6559c206d41d8c4-SIN'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-06 00:55:48,631 | INFO | httpx2 | HTTP Request: POST https://api.openai.com/v1/traces/ingest "HTTP/1.1 204 No Content"
+2026-12-06 00:55:48,631 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 00:55:48,631 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 00:55:48,631 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 00:55:48,631 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 00:55:48,649 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 00:55:48,649 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 00:55:48,649 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-06 00:55:48,649 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 00:55:48,649 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 00:55:49,782 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 204, b'No Content', [(b'Date', b'Sat, 05 Dec 2026 19:55:48 GMT'), (b'Connection', b'keep-alive'), (b'Server', b'cloudflare'), (b'x-request-id', b'req_149ae00f8b834d99b17ab80a3d3b0a8b'), (b'openai-processing-ms', b'423'), (b'openai-version', b'2020-10-01'), (b'openai-organization', b'user-e2rkxolbdw0jew2rmscunkma'), (b'openai-project', b'proj_SBH215AsQ3FJ6Wg4F3Imk40l'), (b'x-openai-proxy-wasm', b'v0.1'), (b'access-control-expose-headers', b'X-Request-ID'), (b'Access-Control-Expose-Headers', b'CF-Ray'), (b'cf-cache-status', b'DYNAMIC'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'CF-RAY', b'a6559c48bdf0d8c4-SIN'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-06 00:55:49,782 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 429, b'Too Many Requests', [(b'Date', b'Sat, 05 Dec 2026 19:55:47 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'262'), (b'Connection', b'keep-alive'), (b'CF-Ray', b'a6559c373d2f05eb-SIN'), (b'CF-Cache-Status', b'DYNAMIC'), (b'Server', b'cloudflare'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'access-control-expose-headers', b'X-Request-ID, Server-Timing-Total, X-OpenAI-Inference-Capacity-Reason'), (b'access-control-expose-headers', b'CF-Ray'), (b'Access-Control-Expose-Headers', b'CF-Ray'), (b'openai-organization', b'user-e2rkxolbdw0jew2rmscunkma'), (b'openai-processing-ms', b'636'), (b'openai-project', b'proj_SBH215AsQ3FJ6Wg4F3Imk40l'), (b'openai-version', b'2020-10-01'), (b'x-request-id', b'req_90c2b6ae676a4a83ac7cafb5366c30af'), (b'set-cookie', b'__cf_bm=zYG_OFSCi1965Wd.ze9SHTfM6dy7cfTky5bA5vii.MA-1796500545.1524136-1.0.1.1-UlYQLrJmj9pLwtL2pKDm17KF7TSfLAdIy2400Ffy14jtWQISIbXUadVn6M2Rrp_B9q29HcX1NaX_gc6En.FCPAv6J4QR7bAVdOCpsililQGSjYGnvaz7BTPDy9Eee_oM; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=api.openai.com; Expires=Sat, 05 Dec 2026 20:25:47 GMT'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-06 00:55:49,782 | INFO | httpx2 | HTTP Request: POST https://api.openai.com/v1/traces/ingest "HTTP/1.1 204 No Content"
+2026-12-06 00:55:49,782 | INFO | httpx2 | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 429 Too Many Requests"
+2026-12-06 00:55:49,782 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 00:55:49,782 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 00:55:49,782 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 00:55:49,782 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 00:55:49,782 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 00:55:49,797 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 00:55:49,782 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 00:55:49,797 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 00:55:50,299 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 00:55:50,299 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 00:55:50,299 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-06 00:55:50,299 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 00:55:50,299 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 00:55:55,198 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 429, b'Too Many Requests', [(b'Date', b'Sat, 05 Dec 2026 19:55:54 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'262'), (b'Connection', b'keep-alive'), (b'CF-Ray', b'a6559c530c1005eb-SIN'), (b'CF-Cache-Status', b'DYNAMIC'), (b'Server', b'cloudflare'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'access-control-expose-headers', b'X-Request-ID, Server-Timing-Total, X-OpenAI-Inference-Capacity-Reason'), (b'access-control-expose-headers', b'CF-Ray'), (b'Access-Control-Expose-Headers', b'CF-Ray'), (b'openai-organization', b'user-e2rkxolbdw0jew2rmscunkma'), (b'openai-processing-ms', b'203'), (b'openai-project', b'proj_SBH215AsQ3FJ6Wg4F3Imk40l'), (b'openai-version', b'2020-10-01'), (b'x-request-id', b'req_8c5f2b0c565f4180b701690704e709aa'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-06 00:55:55,198 | INFO | httpx2 | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 429 Too Many Requests"
+2026-12-06 00:55:55,198 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 00:55:55,198 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 00:55:55,198 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 00:55:55,198 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 00:55:56,182 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 00:55:56,182 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 00:55:56,182 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-06 00:55:56,182 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 00:55:56,182 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 00:55:57,814 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 429, b'Too Many Requests', [(b'Date', b'Sat, 05 Dec 2026 19:55:56 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'262'), (b'Connection', b'keep-alive'), (b'CF-Ray', b'a6559c77cf7605eb-SIN'), (b'CF-Cache-Status', b'DYNAMIC'), (b'Server', b'cloudflare'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'access-control-expose-headers', b'X-Request-ID, Server-Timing-Total, X-OpenAI-Inference-Capacity-Reason'), (b'access-control-expose-headers', b'CF-Ray'), (b'Access-Control-Expose-Headers', b'CF-Ray'), (b'openai-organization', b'user-e2rkxolbdw0jew2rmscunkma'), (b'openai-processing-ms', b'143'), (b'openai-project', b'proj_SBH215AsQ3FJ6Wg4F3Imk40l'), (b'openai-version', b'2020-10-01'), (b'x-request-id', b'req_3364a166741d413c9b3f3df63427cf01'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-06 00:55:57,814 | INFO | httpx2 | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 429 Too Many Requests"
+2026-12-06 00:55:57,831 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 00:55:57,831 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 00:55:57,831 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 00:55:57,831 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 00:55:57,836 | ERROR | openai.agents | Error getting response
+2026-12-06 00:55:58,813 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 00:55:58,813 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 00:55:58,813 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-06 00:55:58,813 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 00:55:58,813 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 00:55:59,480 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 429, b'Too Many Requests', [(b'Date', b'Sat, 05 Dec 2026 19:55:58 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'262'), (b'Connection', b'keep-alive'), (b'CF-Ray', b'a6559c883c9305eb-SIN'), (b'CF-Cache-Status', b'DYNAMIC'), (b'Server', b'cloudflare'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'access-control-expose-headers', b'X-Request-ID, Server-Timing-Total, X-OpenAI-Inference-Capacity-Reason'), (b'access-control-expose-headers', b'CF-Ray'), (b'Access-Control-Expose-Headers', b'CF-Ray'), (b'openai-organization', b'user-e2rkxolbdw0jew2rmscunkma'), (b'openai-processing-ms', b'138'), (b'openai-project', b'proj_SBH215AsQ3FJ6Wg4F3Imk40l'), (b'openai-version', b'2020-10-01'), (b'x-request-id', b'req_0698777fe7644c70a6729c3d5506b37c'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-06 00:55:59,480 | INFO | httpx2 | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 429 Too Many Requests"
+2026-12-06 00:55:59,480 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 00:55:59,480 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 00:55:59,480 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 00:55:59,480 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 00:55:59,480 | ERROR | openai.agents | Error getting response
+2026-12-06 00:55:59,868 | DEBUG | httpcore2.connection | close.started
+2026-12-06 00:55:59,868 | DEBUG | httpcore2.connection | close.complete
+2026-12-06 00:55:59,868 | DEBUG | httpcore2.connection | connect_tcp.started host='api.openai.com' port=443 local_address=None timeout=5.0 socket_options=None
+2026-12-06 00:56:00,132 | DEBUG | httpcore2.connection | connect_tcp.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x0000028FCD714E30>
+2026-12-06 00:56:00,132 | DEBUG | httpcore2.connection | start_tls.started ssl_context=<truststore._api.SSLContext object at 0x0000028FC4BB82D0> server_hostname='api.openai.com' timeout=5.0
+2026-12-06 00:56:00,280 | DEBUG | httpcore2.connection | start_tls.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x0000028FCD7146E0>
+2026-12-06 00:56:00,280 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 00:56:00,280 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 00:56:00,280 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-06 00:56:00,295 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 00:56:00,295 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 00:56:01,546 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 204, b'No Content', [(b'Date', b'Sat, 05 Dec 2026 19:55:59 GMT'), (b'Connection', b'keep-alive'), (b'Server', b'cloudflare'), (b'x-request-id', b'req_0a567f52b0f14530803ac6954c25b767'), (b'openai-processing-ms', b'121'), (b'openai-version', b'2020-10-01'), (b'openai-organization', b'user-e2rkxolbdw0jew2rmscunkma'), (b'openai-project', b'proj_SBH215AsQ3FJ6Wg4F3Imk40l'), (b'x-openai-proxy-wasm', b'v0.1'), (b'access-control-expose-headers', b'X-Request-ID'), (b'Access-Control-Expose-Headers', b'CF-Ray'), (b'cf-cache-status', b'DYNAMIC'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'CF-RAY', b'a6559c918a169c71-SIN'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-06 00:56:01,546 | INFO | httpx2 | HTTP Request: POST https://api.openai.com/v1/traces/ingest "HTTP/1.1 204 No Content"
+2026-12-06 00:56:01,562 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 00:56:01,563 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 00:56:01,563 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 00:56:01,563 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 00:56:01,563 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 00:56:01,563 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 00:56:01,563 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-06 00:56:01,563 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 00:56:01,563 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 00:56:02,174 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 429, b'Too Many Requests', [(b'Date', b'Sat, 05 Dec 2026 19:56:01 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'262'), (b'Connection', b'keep-alive'), (b'CF-Ray', b'a6559c996c8405eb-SIN'), (b'CF-Cache-Status', b'DYNAMIC'), (b'Server', b'cloudflare'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'access-control-expose-headers', b'X-Request-ID, Server-Timing-Total, X-OpenAI-Inference-Capacity-Reason'), (b'access-control-expose-headers', b'CF-Ray'), (b'Access-Control-Expose-Headers', b'CF-Ray'), (b'openai-organization', b'user-e2rkxolbdw0jew2rmscunkma'), (b'openai-processing-ms', b'156'), (b'openai-project', b'proj_SBH215AsQ3FJ6Wg4F3Imk40l'), (b'openai-version', b'2020-10-01'), (b'x-request-id', b'req_33e6c37319174ca0a5e2239da4c449c5'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-06 00:56:02,174 | INFO | httpx2 | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 429 Too Many Requests"
+2026-12-06 00:56:02,177 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 00:56:02,179 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 00:56:02,179 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 00:56:02,179 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 00:56:02,179 | ERROR | openai.agents | Error getting response
+2026-12-06 00:56:05,763 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 00:56:05,763 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 00:56:05,763 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-06 00:56:05,763 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 00:56:05,763 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 00:56:06,600 | DEBUG | httpcore2.connection | close.started
+2026-12-06 00:56:06,600 | DEBUG | httpcore2.connection | close.complete
+2026-12-06 00:56:06,600 | DEBUG | httpcore2.connection | connect_tcp.started host='api.openai.com' port=443 local_address=None timeout=5.0 socket_options=None
+2026-12-06 00:56:06,630 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 429, b'Too Many Requests', [(b'Date', b'Sat, 05 Dec 2026 19:56:05 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'262'), (b'Connection', b'keep-alive'), (b'CF-Ray', b'a6559cb3b9b705eb-SIN'), (b'CF-Cache-Status', b'DYNAMIC'), (b'Server', b'cloudflare'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'access-control-expose-headers', b'X-Request-ID, Server-Timing-Total, X-OpenAI-Inference-Capacity-Reason'), (b'access-control-expose-headers', b'CF-Ray'), (b'Access-Control-Expose-Headers', b'CF-Ray'), (b'openai-organization', b'user-e2rkxolbdw0jew2rmscunkma'), (b'openai-processing-ms', b'368'), (b'openai-project', b'proj_SBH215AsQ3FJ6Wg4F3Imk40l'), (b'openai-version', b'2020-10-01'), (b'x-request-id', b'req_dad6626118b743b79dff351c89e8e638'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-06 00:56:06,630 | INFO | httpx2 | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 429 Too Many Requests"
+2026-12-06 00:56:06,630 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 00:56:06,634 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 00:56:06,634 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 00:56:06,634 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 00:56:06,634 | ERROR | openai.agents | Error getting response
+2026-12-06 00:56:06,634 | ERROR | nexus.orchestrator.system | task 2 failed
+Traceback (most recent call last):
+  File "E:\nexusai\nexus\orchestrator\system.py", line 95, in run_task
+    result = await run_with_approvals(self.team.orchestrator, request, ctx=ctx, approval=self.approval,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\nexus\orchestrator\runner.py", line 21, in run_with_approvals
+    result = await Runner.run(agent, input, context=ctx, hooks=hooks, session=session, max_turns=max_turns)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\run.py", line 355, in run
+    return await runner.run(
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\run.py", line 622, in run
+    return await self._run_impl(starting_agent, input, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\run.py", line 1943, in _run_impl
+    turn_result = await model_task
+                  ^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\run_internal\run_loop.py", line 986, in preserve_tool_task_cancellation
+    return await awaitable
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\run_internal\run_loop.py", line 3052, in run_single_turn
+    new_response = await get_new_response(
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\run_internal\run_loop.py", line 3234, in get_new_response
+    new_response = await get_response_with_retry(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\run_internal\model_retry.py", line 637, in get_response_with_retry
+    response = await _await_model_attempt(get_response(), timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\run_internal\model_retry.py", line 305, in _await_model_attempt
+    return await awaitable
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\models\openai_responses.py", line 631, in get_response
+    response = await self._fetch_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\models\openai_responses.py", line 915, in _fetch_response
+    response = await client.responses.create(**create_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\openai\resources\responses\responses.py", line 3441, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\openai\_base_client.py", line 2090, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\openai\_base_client.py", line 1875, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
+2026-12-06 00:56:06,747 | DEBUG | httpcore2.connection | connect_tcp.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x0000028FCD714BF0>
+2026-12-06 00:56:06,747 | DEBUG | httpcore2.connection | start_tls.started ssl_context=<truststore._api.SSLContext object at 0x0000028FC4BB82D0> server_hostname='api.openai.com' timeout=5.0
+2026-12-06 00:56:06,886 | DEBUG | httpcore2.connection | start_tls.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x0000028FCD714290>
+2026-12-06 00:56:06,886 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 00:56:06,886 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 00:56:06,886 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-06 00:56:06,886 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 00:56:06,886 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 00:56:08,078 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 204, b'No Content', [(b'Date', b'Sat, 05 Dec 2026 19:56:07 GMT'), (b'Connection', b'keep-alive'), (b'Server', b'cloudflare'), (b'x-request-id', b'req_c4ed2090b2da446e98e190cf49fd51d0'), (b'openai-processing-ms', b'806'), (b'openai-version', b'2020-10-01'), (b'openai-organization', b'user-e2rkxolbdw0jew2rmscunkma'), (b'openai-project', b'proj_SBH215AsQ3FJ6Wg4F3Imk40l'), (b'x-openai-proxy-wasm', b'v0.1'), (b'access-control-expose-headers', b'X-Request-ID'), (b'Access-Control-Expose-Headers', b'CF-Ray'), (b'cf-cache-status', b'DYNAMIC'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'CF-RAY', b'a6559cbabf53c5f1-SIN'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-06 00:56:08,078 | INFO | httpx2 | HTTP Request: POST https://api.openai.com/v1/traces/ingest "HTTP/1.1 204 No Content"
+2026-12-06 00:56:08,078 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 00:56:08,078 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 00:56:08,078 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 00:56:08,078 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 00:56:08,078 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 00:56:08,078 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 00:56:08,078 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-06 00:56:08,078 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 00:56:08,078 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 00:56:08,903 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 204, b'No Content', [(b'Date', b'Sat, 05 Dec 2026 19:56:08 GMT'), (b'Connection', b'keep-alive'), (b'Server', b'cloudflare'), (b'x-request-id', b'req_24e2456d74194682a639bc4c0972a6b4'), (b'openai-processing-ms', b'419'), (b'openai-version', b'2020-10-01'), (b'openai-organization', b'user-e2rkxolbdw0jew2rmscunkma'), (b'openai-project', b'proj_SBH215AsQ3FJ6Wg4F3Imk40l'), (b'x-openai-proxy-wasm', b'v0.1'), (b'access-control-expose-headers', b'X-Request-ID'), (b'Access-Control-Expose-Headers', b'CF-Ray'), (b'cf-cache-status', b'DYNAMIC'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'CF-RAY', b'a6559cc24fa8c5f1-SIN'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-06 00:56:08,903 | INFO | httpx2 | HTTP Request: POST https://api.openai.com/v1/traces/ingest "HTTP/1.1 204 No Content"
+2026-12-06 00:56:08,903 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 00:56:08,911 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 00:56:08,912 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 00:56:08,913 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 01:06:01,349 | DEBUG | nexus.orchestrator.hooks | agent start: Orchestrator
+2026-12-06 01:06:01,650 | DEBUG | httpcore2.connection | close.started
+2026-12-06 01:06:01,666 | DEBUG | httpcore2.connection | close.complete
+2026-12-06 01:06:01,666 | DEBUG | httpcore2.connection | connect_tcp.started host='api.openai.com' port=443 local_address=None timeout=5.0 socket_options=None
+2026-12-06 01:06:02,167 | DEBUG | httpcore2.connection | connect_tcp.complete return_value=<httpcore2._backends.anyio.AnyIOStream object at 0x0000028FCE7A0B30>
+2026-12-06 01:06:02,182 | DEBUG | httpcore2.connection | start_tls.started ssl_context=<truststore._api.SSLContext object at 0x0000028FCD1D37D0> server_hostname='api.openai.com' timeout=5.0
+2026-12-06 01:06:03,518 | DEBUG | httpcore2.connection | close.started
+2026-12-06 01:06:03,542 | DEBUG | httpcore2.connection | close.complete
+2026-12-06 01:06:03,542 | DEBUG | httpcore2.connection | connect_tcp.started host='api.openai.com' port=443 local_address=None timeout=5.0 socket_options=None
+2026-12-06 01:06:04,209 | DEBUG | httpcore2.connection | connect_tcp.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x0000028FCE890290>
+2026-12-06 01:06:04,209 | DEBUG | httpcore2.connection | start_tls.started ssl_context=<truststore._api.SSLContext object at 0x0000028FC4BB82D0> server_hostname='api.openai.com' timeout=5.0
+2026-12-06 01:06:04,266 | DEBUG | httpcore2.connection | start_tls.complete return_value=<httpcore2._backends.anyio.AnyIOStream object at 0x0000028FCE7A0AD0>
+2026-12-06 01:06:04,266 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 01:06:04,284 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 01:06:04,284 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-06 01:06:04,284 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 01:06:04,284 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 01:06:06,269 | DEBUG | httpcore2.connection | start_tls.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x0000028FCE7A0470>
+2026-12-06 01:06:06,269 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 01:06:06,269 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 01:06:06,269 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-06 01:06:06,269 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 01:06:06,269 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 01:06:07,818 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 204, b'No Content', [(b'Date', b'Sat, 05 Dec 2026 20:06:07 GMT'), (b'Connection', b'keep-alive'), (b'Server', b'cloudflare'), (b'x-request-id', b'req_bd862fea03d6403db449c5eef1bd85a3'), (b'openai-processing-ms', b'448'), (b'openai-version', b'2020-10-01'), (b'openai-organization', b'user-e2rkxolbdw0jew2rmscunkma'), (b'openai-project', b'proj_SBH215AsQ3FJ6Wg4F3Imk40l'), (b'x-openai-proxy-wasm', b'v0.1'), (b'access-control-expose-headers', b'X-Request-ID'), (b'Access-Control-Expose-Headers', b'CF-Ray'), (b'cf-cache-status', b'DYNAMIC'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'CF-RAY', b'a655ab5cffdd9e89-PMO'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-06 01:06:07,818 | INFO | httpx2 | HTTP Request: POST https://api.openai.com/v1/traces/ingest "HTTP/1.1 204 No Content"
+2026-12-06 01:06:07,834 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 01:06:07,834 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 01:06:07,834 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 01:06:07,834 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 01:06:31,884 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 429, b'Too Many Requests', [(b'Date', b'Sat, 05 Dec 2026 20:06:10 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'262'), (b'Connection', b'keep-alive'), (b'CF-Ray', b'a655ab509f967ac6-SIN'), (b'CF-Cache-Status', b'DYNAMIC'), (b'Server', b'cloudflare'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'access-control-expose-headers', b'X-Request-ID, Server-Timing-Total, X-OpenAI-Inference-Capacity-Reason'), (b'access-control-expose-headers', b'CF-Ray'), (b'Access-Control-Expose-Headers', b'CF-Ray'), (b'openai-organization', b'user-e2rkxolbdw0jew2rmscunkma'), (b'openai-processing-ms', b'325'), (b'openai-project', b'proj_SBH215AsQ3FJ6Wg4F3Imk40l'), (b'openai-version', b'2020-10-01'), (b'x-request-id', b'req_fc1485cd4c2a49468cc08f036691ae2d'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-06 01:06:31,884 | INFO | httpx2 | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 429 Too Many Requests"
+2026-12-06 01:06:31,900 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 01:06:31,900 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 01:06:31,900 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 01:06:31,900 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 01:06:32,316 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 01:06:32,316 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 01:06:32,316 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-06 01:06:32,316 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 01:06:32,316 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 01:06:32,950 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 429, b'Too Many Requests', [(b'Date', b'Sat, 05 Dec 2026 20:06:32 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'262'), (b'Connection', b'keep-alive'), (b'CF-Ray', b'a655abffcf267ac6-SIN'), (b'CF-Cache-Status', b'DYNAMIC'), (b'Server', b'cloudflare'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'access-control-expose-headers', b'X-Request-ID, Server-Timing-Total, X-OpenAI-Inference-Capacity-Reason'), (b'access-control-expose-headers', b'CF-Ray'), (b'Access-Control-Expose-Headers', b'CF-Ray'), (b'openai-organization', b'user-e2rkxolbdw0jew2rmscunkma'), (b'openai-processing-ms', b'155'), (b'openai-project', b'proj_SBH215AsQ3FJ6Wg4F3Imk40l'), (b'openai-version', b'2020-10-01'), (b'x-request-id', b'req_a92bda1c2f37429f847417e38e7dbc7e'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-06 01:06:32,950 | INFO | httpx2 | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 429 Too Many Requests"
+2026-12-06 01:06:32,950 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 01:06:32,950 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 01:06:32,950 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 01:06:32,950 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 01:06:33,915 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 01:06:33,915 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 01:06:33,915 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-06 01:06:33,915 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 01:06:33,915 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 01:06:35,216 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 429, b'Too Many Requests', [(b'Date', b'Sat, 05 Dec 2026 20:06:34 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'262'), (b'Connection', b'keep-alive'), (b'CF-Ray', b'a655ac09c8007ac6-SIN'), (b'CF-Cache-Status', b'DYNAMIC'), (b'Server', b'cloudflare'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'access-control-expose-headers', b'X-Request-ID, Server-Timing-Total, X-OpenAI-Inference-Capacity-Reason'), (b'access-control-expose-headers', b'CF-Ray'), (b'Access-Control-Expose-Headers', b'CF-Ray'), (b'openai-organization', b'user-e2rkxolbdw0jew2rmscunkma'), (b'openai-processing-ms', b'129'), (b'openai-project', b'proj_SBH215AsQ3FJ6Wg4F3Imk40l'), (b'openai-version', b'2020-10-01'), (b'x-request-id', b'req_df612a0efb6a4339a9e9b862cf78b328'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-06 01:06:35,216 | INFO | httpx2 | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 429 Too Many Requests"
+2026-12-06 01:06:35,216 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 01:06:35,216 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 01:06:35,216 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 01:06:35,216 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 01:06:35,248 | ERROR | openai.agents | Error getting response
+2026-12-06 01:06:36,315 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 01:06:36,315 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 01:06:36,315 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-06 01:06:36,332 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 01:06:36,332 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 01:06:38,121 | DEBUG | httpcore2.connection | close.started
+2026-12-06 01:06:38,121 | DEBUG | httpcore2.connection | close.complete
+2026-12-06 01:06:38,121 | DEBUG | httpcore2.connection | connect_tcp.started host='api.openai.com' port=443 local_address=None timeout=5.0 socket_options=None
+2026-12-06 01:06:39,580 | DEBUG | httpcore2.connection | connect_tcp.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x0000028FCE890680>
+2026-12-06 01:06:39,580 | DEBUG | httpcore2.connection | start_tls.started ssl_context=<truststore._api.SSLContext object at 0x0000028FC4BB82D0> server_hostname='api.openai.com' timeout=5.0
+2026-12-06 01:06:39,866 | DEBUG | httpcore2.connection | start_tls.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x0000028FCE890B30>
+2026-12-06 01:06:39,866 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 01:06:39,866 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 01:06:39,866 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-06 01:06:39,866 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 01:06:39,866 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 01:06:41,081 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 204, b'No Content', [(b'Date', b'Sat, 05 Dec 2026 20:06:40 GMT'), (b'Connection', b'keep-alive'), (b'Server', b'cloudflare'), (b'x-request-id', b'req_e9cc1722dfdd4dffaf9fd812d804769a'), (b'openai-processing-ms', b'506'), (b'openai-version', b'2020-10-01'), (b'openai-organization', b'user-e2rkxolbdw0jew2rmscunkma'), (b'openai-project', b'proj_SBH215AsQ3FJ6Wg4F3Imk40l'), (b'x-openai-proxy-wasm', b'v0.1'), (b'access-control-expose-headers', b'X-Request-ID'), (b'Access-Control-Expose-Headers', b'CF-Ray'), (b'cf-cache-status', b'DYNAMIC'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'CF-RAY', b'a655ac2efbdc74d8-PMO'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-06 01:06:41,081 | INFO | httpx2 | HTTP Request: POST https://api.openai.com/v1/traces/ingest "HTTP/1.1 204 No Content"
+2026-12-06 01:06:41,081 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 01:06:41,081 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 01:06:41,081 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 01:06:41,081 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 01:06:41,799 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 429, b'Too Many Requests', [(b'Date', b'Sat, 05 Dec 2026 20:06:40 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'262'), (b'Connection', b'keep-alive'), (b'CF-Ray', b'a655ac18db537ac6-SIN'), (b'CF-Cache-Status', b'DYNAMIC'), (b'Server', b'cloudflare'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'access-control-expose-headers', b'X-Request-ID, Server-Timing-Total, X-OpenAI-Inference-Capacity-Reason'), (b'access-control-expose-headers', b'CF-Ray'), (b'Access-Control-Expose-Headers', b'CF-Ray'), (b'openai-organization', b'user-e2rkxolbdw0jew2rmscunkma'), (b'openai-processing-ms', b'139'), (b'openai-project', b'proj_SBH215AsQ3FJ6Wg4F3Imk40l'), (b'openai-version', b'2020-10-01'), (b'x-request-id', b'req_ad23a7a85164473caa6e9be7e1e67188'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-06 01:06:41,799 | INFO | httpx2 | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 429 Too Many Requests"
+2026-12-06 01:06:41,799 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 01:06:41,799 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 01:06:41,799 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 01:06:41,799 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 01:06:41,799 | ERROR | openai.agents | Error getting response
+2026-12-06 01:06:44,047 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 01:06:44,047 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 01:06:44,047 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-06 01:06:44,047 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 01:06:44,047 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 01:06:44,914 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 429, b'Too Many Requests', [(b'Date', b'Sat, 05 Dec 2026 20:06:44 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'262'), (b'Connection', b'keep-alive'), (b'CF-Ray', b'a655ac492f427ac6-SIN'), (b'CF-Cache-Status', b'DYNAMIC'), (b'Server', b'cloudflare'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'access-control-expose-headers', b'X-Request-ID, Server-Timing-Total, X-OpenAI-Inference-Capacity-Reason'), (b'access-control-expose-headers', b'CF-Ray'), (b'Access-Control-Expose-Headers', b'CF-Ray'), (b'openai-organization', b'user-e2rkxolbdw0jew2rmscunkma'), (b'openai-processing-ms', b'274'), (b'openai-project', b'proj_SBH215AsQ3FJ6Wg4F3Imk40l'), (b'openai-version', b'2020-10-01'), (b'x-request-id', b'req_6bdeb781a1da48ec9c04578a28c63435'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-06 01:06:44,914 | INFO | httpx2 | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 429 Too Many Requests"
+2026-12-06 01:06:44,914 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 01:06:44,914 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 01:06:44,914 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 01:06:44,914 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 01:06:44,914 | ERROR | openai.agents | Error getting response
+2026-12-06 01:06:46,133 | DEBUG | httpcore2.connection | close.started
+2026-12-06 01:06:46,133 | DEBUG | httpcore2.connection | close.complete
+2026-12-06 01:06:46,133 | DEBUG | httpcore2.connection | connect_tcp.started host='api.openai.com' port=443 local_address=None timeout=5.0 socket_options=None
+2026-12-06 01:06:46,253 | DEBUG | httpcore2.connection | connect_tcp.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x0000028FCD139400>
+2026-12-06 01:06:46,253 | DEBUG | httpcore2.connection | start_tls.started ssl_context=<truststore._api.SSLContext object at 0x0000028FC4BB82D0> server_hostname='api.openai.com' timeout=5.0
+2026-12-06 01:06:46,448 | DEBUG | httpcore2.connection | start_tls.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x0000028FCE7A0BF0>
+2026-12-06 01:06:46,448 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 01:06:46,448 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 01:06:46,448 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-06 01:06:46,448 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 01:06:46,448 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 01:06:47,013 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 204, b'No Content', [(b'Date', b'Sat, 05 Dec 2026 20:06:46 GMT'), (b'Connection', b'keep-alive'), (b'Server', b'cloudflare'), (b'x-request-id', b'req_c971067a44f6476990c1354b89207d95'), (b'openai-processing-ms', b'122'), (b'openai-version', b'2020-10-01'), (b'openai-organization', b'user-e2rkxolbdw0jew2rmscunkma'), (b'openai-project', b'proj_SBH215AsQ3FJ6Wg4F3Imk40l'), (b'x-openai-proxy-wasm', b'v0.1'), (b'access-control-expose-headers', b'X-Request-ID'), (b'Access-Control-Expose-Headers', b'CF-Ray'), (b'cf-cache-status', b'DYNAMIC'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'CF-RAY', b'a655ac5828762770-PMO'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-06 01:06:47,013 | INFO | httpx2 | HTTP Request: POST https://api.openai.com/v1/traces/ingest "HTTP/1.1 204 No Content"
+2026-12-06 01:06:47,013 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 01:06:47,030 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 01:06:47,030 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 01:06:47,030 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 01:06:48,914 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 01:06:48,914 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 01:06:48,914 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-06 01:06:48,914 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 01:06:48,914 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 01:06:49,582 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 429, b'Too Many Requests', [(b'Date', b'Sat, 05 Dec 2026 20:06:48 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'262'), (b'Connection', b'keep-alive'), (b'CF-Ray', b'a655ac679eaf7ac6-SIN'), (b'CF-Cache-Status', b'DYNAMIC'), (b'Server', b'cloudflare'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'access-control-expose-headers', b'X-Request-ID, Server-Timing-Total, X-OpenAI-Inference-Capacity-Reason'), (b'access-control-expose-headers', b'CF-Ray'), (b'Access-Control-Expose-Headers', b'CF-Ray'), (b'openai-organization', b'user-e2rkxolbdw0jew2rmscunkma'), (b'openai-processing-ms', b'189'), (b'openai-project', b'proj_SBH215AsQ3FJ6Wg4F3Imk40l'), (b'openai-version', b'2020-10-01'), (b'x-request-id', b'req_2aa94512db824560bcf52260fe5935c3'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-06 01:06:49,582 | INFO | httpx2 | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 429 Too Many Requests"
+2026-12-06 01:06:49,582 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 01:06:49,582 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 01:06:49,582 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 01:06:49,582 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 01:06:49,582 | ERROR | openai.agents | Error getting response
+2026-12-06 01:06:49,634 | ERROR | nexus.orchestrator.system | task 3 failed
+Traceback (most recent call last):
+  File "E:\nexusai\nexus\orchestrator\system.py", line 95, in run_task
+    result = await run_with_approvals(self.team.orchestrator, request, ctx=ctx, approval=self.approval,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\nexus\orchestrator\runner.py", line 21, in run_with_approvals
+    result = await Runner.run(agent, input, context=ctx, hooks=hooks, session=session, max_turns=max_turns)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\run.py", line 355, in run
+    return await runner.run(
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\run.py", line 622, in run
+    return await self._run_impl(starting_agent, input, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\run.py", line 1943, in _run_impl
+    turn_result = await model_task
+                  ^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\run_internal\run_loop.py", line 986, in preserve_tool_task_cancellation
+    return await awaitable
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\run_internal\run_loop.py", line 3052, in run_single_turn
+    new_response = await get_new_response(
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\run_internal\run_loop.py", line 3234, in get_new_response
+    new_response = await get_response_with_retry(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\run_internal\model_retry.py", line 637, in get_response_with_retry
+    response = await _await_model_attempt(get_response(), timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\run_internal\model_retry.py", line 305, in _await_model_attempt
+    return await awaitable
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\models\openai_responses.py", line 631, in get_response
+    response = await self._fetch_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\models\openai_responses.py", line 915, in _fetch_response
+    response = await client.responses.create(**create_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\openai\resources\responses\responses.py", line 3441, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\openai\_base_client.py", line 2090, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\openai\_base_client.py", line 1875, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
+2026-12-06 01:06:52,163 | DEBUG | httpcore2.connection | close.started
+2026-12-06 01:06:52,163 | DEBUG | httpcore2.connection | close.complete
+2026-12-06 01:06:52,163 | DEBUG | httpcore2.connection | connect_tcp.started host='api.openai.com' port=443 local_address=None timeout=5.0 socket_options=None
+2026-12-06 01:06:52,305 | DEBUG | httpcore2.connection | connect_tcp.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x0000028FCE892BA0>
+2026-12-06 01:06:52,305 | DEBUG | httpcore2.connection | start_tls.started ssl_context=<truststore._api.SSLContext object at 0x0000028FC4BB82D0> server_hostname='api.openai.com' timeout=5.0
+2026-12-06 01:06:52,463 | DEBUG | httpcore2.connection | start_tls.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x0000028FCE892870>
+2026-12-06 01:06:52,463 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 01:06:52,463 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 01:06:52,463 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-06 01:06:52,463 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 01:06:52,463 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 01:06:52,913 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 204, b'No Content', [(b'Date', b'Sat, 05 Dec 2026 20:06:52 GMT'), (b'Connection', b'keep-alive'), (b'Server', b'cloudflare'), (b'x-request-id', b'req_64e847fa76224378b8f598236f766483'), (b'openai-processing-ms', b'84'), (b'openai-version', b'2020-10-01'), (b'openai-organization', b'user-e2rkxolbdw0jew2rmscunkma'), (b'openai-project', b'proj_SBH215AsQ3FJ6Wg4F3Imk40l'), (b'x-openai-proxy-wasm', b'v0.1'), (b'access-control-expose-headers', b'X-Request-ID'), (b'Access-Control-Expose-Headers', b'CF-Ray'), (b'cf-cache-status', b'DYNAMIC'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'CF-RAY', b'a655ac7dabf0f942-PMO'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-06 01:06:52,917 | INFO | httpx2 | HTTP Request: POST https://api.openai.com/v1/traces/ingest "HTTP/1.1 204 No Content"
+2026-12-06 01:06:52,917 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 01:06:52,917 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 01:06:52,917 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 01:06:52,917 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 01:07:23,519 | INFO | nexus.mcp_servers.hub | GitHub MCP disabled (set GITHUB_PERSONAL_ACCESS_TOKEN to enable)
+2026-12-06 01:07:24,452 | ERROR | openai.agents | Failed to connect MCP server
+2026-12-06 01:07:27,813 | ERROR | nexus.mcp_servers.hub | MCP server custom failed to connect: unhandled errors in a TaskGroup (1 sub-exception)
+2026-12-06 01:07:27,813 | INFO | nexus.mcp_servers.hub | MCP servers active: filesystem, web_search, database
+2026-12-06 01:08:58,518 | DEBUG | nexus.orchestrator.hooks | agent start: Orchestrator
+2026-12-06 01:08:59,692 | DEBUG | httpcore2.connection | connect_tcp.started host='api.groq.com' port=443 local_address=None timeout=5.0 socket_options=None
+2026-12-06 01:09:00,442 | DEBUG | httpcore2.connection | connect_tcp.complete return_value=<httpcore2._backends.anyio.AnyIOStream object at 0x00000272F0C52AB0>
+2026-12-06 01:09:00,442 | DEBUG | httpcore2.connection | start_tls.started ssl_context=<truststore._api.SSLContext object at 0x00000272E86482D0> server_hostname='api.groq.com' timeout=5.0
+2026-12-06 01:09:00,623 | DEBUG | httpcore2.connection | start_tls.complete return_value=<httpcore2._backends.anyio.AnyIOStream object at 0x00000272F0B95250>
+2026-12-06 01:09:00,627 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 01:09:00,627 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 01:09:00,627 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-06 01:09:00,627 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 01:09:00,627 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 01:09:00,907 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 404, b'Not Found', [(b'Date', b'Sat, 05 Dec 2026 20:08:59 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Cache-Control', b'private, max-age=0, no-store, no-cache, must-revalidate'), (b'Server', b'cloudflare'), (b'vary', b'Origin'), (b'x-groq-region', b'dmm'), (b'x-request-id', b'req_01m93x5zsce9h8wt3pwvds0wcr'), (b'via', b'1.1 google'), (b'cf-cache-status', b'DYNAMIC'), (b'set-cookie', b'__cf_bm=ZbHmUZ9oWY3ey1b9SOcnyMPwNhsUybO4VuDbnBdNaJo-1796501339.924783-1.0.1.1-gBMFLj5ICO0U9NuHoRvUCSDujSu47rp1b3xPQE50dy1MqSel6I3WNJspdpiRJhrHQ6YvhW.xgaMkM9EnngwIHS66RdBggdxt4KyQLIVsOVpT5G_jW.9wmS3YVvuzuPYM; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=groq.com; Expires=Sat, 05 Dec 2026 20:38:59 GMT'), (b'Strict-Transport-Security', b'max-age=15552000'), (b'Content-Encoding', b'gzip'), (b'CF-RAY', b'a655af9e8933f9e3-MCT'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-06 01:09:00,912 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-12-06 01:09:00,912 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 01:09:00,912 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 01:09:00,923 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 01:09:00,923 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 01:09:00,927 | ERROR | nexus.orchestrator.system | task 4 failed
+Traceback (most recent call last):
+  File "E:\nexusai\nexus\orchestrator\system.py", line 95, in run_task
+    result = await run_with_approvals(self.team.orchestrator, request, ctx=ctx, approval=self.approval,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\nexus\orchestrator\runner.py", line 21, in run_with_approvals
+    result = await Runner.run(agent, input, context=ctx, hooks=hooks, session=session, max_turns=max_turns)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\run.py", line 355, in run
+    return await runner.run(
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\run.py", line 622, in run
+    return await self._run_impl(starting_agent, input, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\run.py", line 1943, in _run_impl
+    turn_result = await model_task
+                  ^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\run_internal\run_loop.py", line 986, in preserve_tool_task_cancellation
+    return await awaitable
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\run_internal\run_loop.py", line 3052, in run_single_turn
+    new_response = await get_new_response(
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\run_internal\run_loop.py", line 3234, in get_new_response
+    new_response = await get_response_with_retry(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\run_internal\model_retry.py", line 637, in get_response_with_retry
+    response = await _await_model_attempt(get_response(), timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\run_internal\model_retry.py", line 305, in _await_model_attempt
+    return await awaitable
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\models\openai_chatcompletions.py", line 284, in get_response
+    response = await self._fetch_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\models\openai_chatcompletions.py", line 808, in _fetch_response
+    ret = await self._get_client().chat.completions.create(**create_kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\openai\resources\chat\completions\completions.py", line 3413, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\openai\_base_client.py", line 2090, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\openai\_base_client.py", line 1875, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.NotFoundError: Error code: 404 - The model `gpt-oss-120b` does not exist or you do not have access to it. Please pass the full model_id including any prefixes.
+2026-12-06 01:09:59,870 | DEBUG | nexus.orchestrator.hooks | agent start: Orchestrator
+2026-12-06 01:09:59,872 | DEBUG | httpcore2.connection | close.started
+2026-12-06 01:09:59,872 | DEBUG | httpcore2.connection | close.complete
+2026-12-06 01:09:59,872 | DEBUG | httpcore2.connection | connect_tcp.started host='api.groq.com' port=443 local_address=None timeout=5.0 socket_options=None
+2026-12-06 01:10:00,009 | DEBUG | httpcore2.connection | connect_tcp.complete return_value=<httpcore2._backends.anyio.AnyIOStream object at 0x00000272F0C204D0>
+2026-12-06 01:10:00,009 | DEBUG | httpcore2.connection | start_tls.started ssl_context=<truststore._api.SSLContext object at 0x00000272E86482D0> server_hostname='api.groq.com' timeout=5.0
+2026-12-06 01:10:00,072 | DEBUG | httpcore2.connection | start_tls.complete return_value=<httpcore2._backends.anyio.AnyIOStream object at 0x00000272F0C20DD0>
+2026-12-06 01:10:00,072 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 01:10:00,072 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 01:10:00,072 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-06 01:10:00,072 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 01:10:00,072 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 01:10:00,171 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 404, b'Not Found', [(b'Date', b'Sat, 05 Dec 2026 20:09:59 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Cache-Control', b'private, max-age=0, no-store, no-cache, must-revalidate'), (b'Server', b'cloudflare'), (b'vary', b'Origin'), (b'x-groq-region', b'dmm'), (b'x-request-id', b'req_01m93x7sv3en8b9qxgv2ns7ccy'), (b'via', b'1.1 google'), (b'cf-cache-status', b'DYNAMIC'), (b'Strict-Transport-Security', b'max-age=15552000'), (b'Content-Encoding', b'gzip'), (b'CF-RAY', b'a655b1121a7af9e7-MCT'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-06 01:10:00,173 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-12-06 01:10:00,175 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 01:10:00,175 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 01:10:00,175 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 01:10:00,175 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 01:10:00,175 | ERROR | nexus.orchestrator.system | task 5 failed
+Traceback (most recent call last):
+  File "E:\nexusai\nexus\orchestrator\system.py", line 95, in run_task
+    result = await run_with_approvals(self.team.orchestrator, request, ctx=ctx, approval=self.approval,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\nexus\orchestrator\runner.py", line 21, in run_with_approvals
+    result = await Runner.run(agent, input, context=ctx, hooks=hooks, session=session, max_turns=max_turns)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\run.py", line 355, in run
+    return await runner.run(
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\run.py", line 622, in run
+    return await self._run_impl(starting_agent, input, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\run.py", line 1943, in _run_impl
+    turn_result = await model_task
+                  ^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\run_internal\run_loop.py", line 986, in preserve_tool_task_cancellation
+    return await awaitable
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\run_internal\run_loop.py", line 3052, in run_single_turn
+    new_response = await get_new_response(
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\run_internal\run_loop.py", line 3234, in get_new_response
+    new_response = await get_response_with_retry(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\run_internal\model_retry.py", line 637, in get_response_with_retry
+    response = await _await_model_attempt(get_response(), timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\run_internal\model_retry.py", line 305, in _await_model_attempt
+    return await awaitable
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\models\openai_chatcompletions.py", line 284, in get_response
+    response = await self._fetch_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\agents\models\openai_chatcompletions.py", line 808, in _fetch_response
+    ret = await self._get_client().chat.completions.create(**create_kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\openai\resources\chat\completions\completions.py", line 3413, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\openai\_base_client.py", line 2090, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wani\Desktop\nexusai\.venv\Lib\site-packages\openai\_base_client.py", line 1875, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.NotFoundError: Error code: 404 - The model `gpt-oss-120b` does not exist or you do not have access to it. Please pass the full model_id including any prefixes.
+2026-12-06 21:02:25,541 | INFO | nexus.mcp_servers.hub | GitHub MCP disabled (set GITHUB_PERSONAL_ACCESS_TOKEN to enable)
+2026-12-06 21:02:26,146 | ERROR | openai.agents | Failed to connect MCP server
+2026-12-06 21:02:31,248 | ERROR | nexus.mcp_servers.hub | MCP server custom failed to connect: unhandled errors in a TaskGroup (1 sub-exception)
+2026-12-06 21:02:31,248 | INFO | nexus.mcp_servers.hub | MCP servers active: filesystem, web_search, database
+2026-12-06 21:07:49,273 | INFO | nexus.mcp_servers.hub | GitHub MCP disabled (set GITHUB_PERSONAL_ACCESS_TOKEN to enable)
+2026-12-06 21:07:49,960 | ERROR | openai.agents | Failed to connect MCP server
+2026-12-06 21:07:54,650 | ERROR | nexus.mcp_servers.hub | MCP server custom failed to connect: unhandled errors in a TaskGroup (1 sub-exception)
+2026-12-06 21:07:54,650 | INFO | nexus.mcp_servers.hub | MCP servers active: filesystem, web_search, database
+2026-12-06 21:08:27,399 | INFO | nexus.mcp_servers.hub | GitHub MCP disabled (set GITHUB_PERSONAL_ACCESS_TOKEN to enable)
+2026-12-06 21:08:28,221 | ERROR | openai.agents | Failed to connect MCP server
+2026-12-06 21:08:32,462 | ERROR | nexus.mcp_servers.hub | MCP server custom failed to connect: unhandled errors in a TaskGroup (1 sub-exception)
+2026-12-06 21:08:32,462 | INFO | nexus.mcp_servers.hub | MCP servers active: filesystem, web_search, database
+2026-12-06 21:08:46,598 | DEBUG | nexus.orchestrator.hooks | agent start: Orchestrator
+2026-12-06 21:08:46,997 | DEBUG | httpcore2.connection | connect_tcp.started host='api.groq.com' port=443 local_address=None timeout=5.0 socket_options=None
+2026-12-06 21:08:47,148 | DEBUG | httpcore2.connection | connect_tcp.complete return_value=<httpcore2._backends.anyio.AnyIOStream object at 0x000001461A9D8410>
+2026-12-06 21:08:47,148 | DEBUG | httpcore2.connection | start_tls.started ssl_context=<truststore._api.SSLContext object at 0x000001461A7A3D50> server_hostname='api.groq.com' timeout=5.0
+2026-12-06 21:08:47,364 | DEBUG | httpcore2.connection | start_tls.complete return_value=<httpcore2._backends.anyio.AnyIOStream object at 0x000001461A898DD0>
+2026-12-06 21:08:47,364 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 21:08:47,364 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 21:08:47,364 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-06 21:08:47,380 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 21:08:47,380 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 21:08:47,531 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 404, b'Not Found', [(b'Date', b'Sun, 06 Dec 2026 16:08:47 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Cache-Control', b'private, max-age=0, no-store, no-cache, must-revalidate'), (b'Server', b'cloudflare'), (b'vary', b'Origin'), (b'x-groq-region', b'dmm'), (b'x-request-id', b'req_01m961twehe2g9xkqyw851fmqz'), (b'via', b'1.1 google'), (b'cf-cache-status', b'DYNAMIC'), (b'set-cookie', b'__cf_bm=niXrmWQKIan9SndFhK3ErpebBQkSJWW.un6zZ0pm5J8-1796573327.807673-1.0.1.1-yjj3UNOggfC814Zypd_2q..wrq9YQ3NPnEBIWaWA2Y.RSKpQ6hfDXPhqE0IODcQ31W1U1.0LCnp3oRgTHrGbUiNyvhVzUwowpFUKTH5_tpz2dtBCpMjRv225P5c67mWc; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=groq.com; Expires=Sun, 06 Dec 2026 16:38:47 GMT'), (b'Strict-Transport-Security', b'max-age=15552000'), (b'Content-Encoding', b'gzip'), (b'CF-RAY', b'a65c8d22cfa7d1d0-MCT'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-06 21:08:47,531 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-12-06 21:08:47,531 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 21:08:47,531 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 21:08:47,546 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 21:08:47,546 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 21:08:47,548 | ERROR | nexus.orchestrator.system | task 6 failed
+Traceback (most recent call last):
+  File "E:\nexusai\nexus\orchestrator\system.py", line 95, in run_task
+    result = await run_with_approvals(self.team.orchestrator, request, ctx=ctx, approval=self.approval,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\nexus\orchestrator\runner.py", line 21, in run_with_approvals
+    result = await Runner.run(agent, input, context=ctx, hooks=hooks, session=session, max_turns=max_turns)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run.py", line 355, in run
+    return await runner.run(
+           ^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run.py", line 622, in run
+    return await self._run_impl(starting_agent, input, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run.py", line 1943, in _run_impl
+    turn_result = await model_task
+                  ^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run_internal\run_loop.py", line 986, in preserve_tool_task_cancellation
+    return await awaitable
+           ^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run_internal\run_loop.py", line 3052, in run_single_turn
+    new_response = await get_new_response(
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run_internal\run_loop.py", line 3234, in get_new_response
+    new_response = await get_response_with_retry(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run_internal\model_retry.py", line 637, in get_response_with_retry
+    response = await _await_model_attempt(get_response(), timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run_internal\model_retry.py", line 305, in _await_model_attempt
+    return await awaitable
+           ^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\models\openai_chatcompletions.py", line 284, in get_response
+    response = await self._fetch_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\models\openai_chatcompletions.py", line 808, in _fetch_response
+    ret = await self._get_client().chat.completions.create(**create_kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\openai\resources\chat\completions\completions.py", line 3413, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\openai\_base_client.py", line 2090, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\openai\_base_client.py", line 1875, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.NotFoundError: Error code: 404 - The model `gpt-oss-120b` does not exist or you do not have access to it. Please pass the full model_id including any prefixes.
+2026-12-06 21:09:28,182 | DEBUG | nexus.orchestrator.hooks | agent start: Orchestrator
+2026-12-06 21:09:28,195 | DEBUG | httpcore2.connection | close.started
+2026-12-06 21:09:28,195 | DEBUG | httpcore2.connection | close.complete
+2026-12-06 21:09:28,195 | DEBUG | httpcore2.connection | connect_tcp.started host='api.groq.com' port=443 local_address=None timeout=5.0 socket_options=None
+2026-12-06 21:09:28,317 | DEBUG | httpcore2.connection | connect_tcp.complete return_value=<httpcore2._backends.anyio.AnyIOStream object at 0x000001461AE58E60>
+2026-12-06 21:09:28,317 | DEBUG | httpcore2.connection | start_tls.started ssl_context=<truststore._api.SSLContext object at 0x000001461A7A3D50> server_hostname='api.groq.com' timeout=5.0
+2026-12-06 21:09:28,458 | DEBUG | httpcore2.connection | start_tls.complete return_value=<httpcore2._backends.anyio.AnyIOStream object at 0x000001461A7ADFD0>
+2026-12-06 21:09:28,458 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 21:09:28,458 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 21:09:28,458 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-06 21:09:28,458 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 21:09:28,458 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 21:09:28,614 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 404, b'Not Found', [(b'Date', b'Sun, 06 Dec 2026 16:09:28 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Cache-Control', b'private, max-age=0, no-store, no-cache, must-revalidate'), (b'Server', b'cloudflare'), (b'vary', b'Origin'), (b'x-groq-region', b'dmm'), (b'x-request-id', b'req_01m961w4jqepn9kpgsddwqhqjy'), (b'via', b'1.1 google'), (b'cf-cache-status', b'DYNAMIC'), (b'Strict-Transport-Security', b'max-age=15552000'), (b'Content-Encoding', b'gzip'), (b'CF-RAY', b'a65c8e2398c0d1dc-MCT'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-06 21:09:28,614 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-12-06 21:09:28,614 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 21:09:28,614 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 21:09:28,630 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 21:09:28,630 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 21:09:28,630 | ERROR | nexus.orchestrator.system | task 7 failed
+Traceback (most recent call last):
+  File "E:\nexusai\nexus\orchestrator\system.py", line 95, in run_task
+    result = await run_with_approvals(self.team.orchestrator, request, ctx=ctx, approval=self.approval,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\nexus\orchestrator\runner.py", line 21, in run_with_approvals
+    result = await Runner.run(agent, input, context=ctx, hooks=hooks, session=session, max_turns=max_turns)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run.py", line 355, in run
+    return await runner.run(
+           ^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run.py", line 622, in run
+    return await self._run_impl(starting_agent, input, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run.py", line 1943, in _run_impl
+    turn_result = await model_task
+                  ^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run_internal\run_loop.py", line 986, in preserve_tool_task_cancellation
+    return await awaitable
+           ^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run_internal\run_loop.py", line 3052, in run_single_turn
+    new_response = await get_new_response(
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run_internal\run_loop.py", line 3234, in get_new_response
+    new_response = await get_response_with_retry(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run_internal\model_retry.py", line 637, in get_response_with_retry
+    response = await _await_model_attempt(get_response(), timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run_internal\model_retry.py", line 305, in _await_model_attempt
+    return await awaitable
+           ^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\models\openai_chatcompletions.py", line 284, in get_response
+    response = await self._fetch_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\models\openai_chatcompletions.py", line 808, in _fetch_response
+    ret = await self._get_client().chat.completions.create(**create_kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\openai\resources\chat\completions\completions.py", line 3413, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\openai\_base_client.py", line 2090, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\openai\_base_client.py", line 1875, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.NotFoundError: Error code: 404 - The model `gpt-oss-120b` does not exist or you do not have access to it. Please pass the full model_id including any prefixes.
+2026-12-06 21:10:22,775 | DEBUG | httpcore2.connection | connect_tcp.started host='api.groq.com' port=443 local_address=None timeout=5.0 socket_options=None
+2026-12-06 21:10:22,900 | DEBUG | httpcore2.connection | connect_tcp.complete return_value=<httpcore2._backends.anyio.AnyIOStream object at 0x0000016FF05E7C80>
+2026-12-06 21:10:22,900 | DEBUG | httpcore2.connection | start_tls.started ssl_context=<truststore._api.SSLContext object at 0x0000016FF06BBCD0> server_hostname='api.groq.com' timeout=5.0
+2026-12-06 21:10:23,110 | DEBUG | httpcore2.connection | start_tls.complete return_value=<httpcore2._backends.anyio.AnyIOStream object at 0x0000016FF0341B80>
+2026-12-06 21:10:23,110 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'GET']>
+2026-12-06 21:10:23,110 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 21:10:23,110 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'GET']>
+2026-12-06 21:10:23,110 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 21:10:23,110 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'GET']>
+2026-12-06 21:10:23,532 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Sun, 06 Dec 2026 16:10:23 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Cache-Control', b'private, max-age=0, no-store, no-cache, must-revalidate'), (b'Server', b'cloudflare'), (b'vary', b'Origin'), (b'x-groq-region', b'dls'), (b'x-request-id', b'req_01m961xt2fercrf2195djry52f'), (b'via', b'1.1 google'), (b'alt-svc', b'h3=":443"; ma=86400'), (b'cf-cache-status', b'DYNAMIC'), (b'set-cookie', b'__cf_bm=M68sE4jwKJYxJcdapHUydoT3hRX8f.s7nPAEnvx3Enw-1796573423.5522833-1.0.1.1-_ereMuO0NxiGDg_K1R50Dkh6SgmN2Es969IKlzvZSJEofIizcIIdDyPmh0kFUkUvUgJ89DqYQCKCejMWj6y1KlCUKD1gc0XE.GhbewuQOFLm1ZwathWenB.lpOGUMPEQ; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=groq.com; Expires=Sun, 06 Dec 2026 16:40:23 GMT'), (b'Strict-Transport-Security', b'max-age=15552000'), (b'Content-Encoding', b'gzip'), (b'CF-RAY', b'a65c8f792f63d1d8-MCT')])
+2026-12-06 21:10:23,532 | INFO | httpx2 | HTTP Request: GET https://api.groq.com/openai/v1/models "HTTP/1.1 200 OK"
+2026-12-06 21:10:23,532 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'GET']>
+2026-12-06 21:10:23,532 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 21:10:23,532 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 21:10:23,532 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 21:11:45,124 | DEBUG | nexus.orchestrator.hooks | agent start: Orchestrator
+2026-12-06 21:11:45,124 | DEBUG | httpcore2.connection | close.started
+2026-12-06 21:11:45,138 | DEBUG | httpcore2.connection | close.complete
+2026-12-06 21:11:45,139 | DEBUG | httpcore2.connection | connect_tcp.started host='api.groq.com' port=443 local_address=None timeout=5.0 socket_options=None
+2026-12-06 21:11:45,257 | DEBUG | httpcore2.connection | connect_tcp.complete return_value=<httpcore2._backends.anyio.AnyIOStream object at 0x000001461AE749B0>
+2026-12-06 21:11:45,257 | DEBUG | httpcore2.connection | start_tls.started ssl_context=<truststore._api.SSLContext object at 0x000001461A7A3D50> server_hostname='api.groq.com' timeout=5.0
+2026-12-06 21:11:45,372 | DEBUG | httpcore2.connection | start_tls.complete return_value=<httpcore2._backends.anyio.AnyIOStream object at 0x000001461AE75EB0>
+2026-12-06 21:11:45,372 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 21:11:45,372 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 21:11:45,372 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-06 21:11:45,372 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 21:11:45,372 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 21:11:45,524 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 404, b'Not Found', [(b'Date', b'Sun, 06 Dec 2026 16:11:45 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Cache-Control', b'private, max-age=0, no-store, no-cache, must-revalidate'), (b'Server', b'cloudflare'), (b'vary', b'Origin'), (b'x-groq-region', b'dmm'), (b'x-request-id', b'req_01m9620a98e13ryr8rhp196nrj'), (b'via', b'1.1 google'), (b'cf-cache-status', b'DYNAMIC'), (b'Strict-Transport-Security', b'max-age=15552000'), (b'Content-Encoding', b'gzip'), (b'CF-RAY', b'a65c917b4eb4f9f4-MCT'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-06 21:11:45,524 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-12-06 21:11:45,524 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 21:11:45,524 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 21:11:45,524 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 21:11:45,524 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 21:11:45,540 | ERROR | nexus.orchestrator.system | task 8 failed
+Traceback (most recent call last):
+  File "E:\nexusai\nexus\orchestrator\system.py", line 95, in run_task
+    result = await run_with_approvals(self.team.orchestrator, request, ctx=ctx, approval=self.approval,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\nexus\orchestrator\runner.py", line 21, in run_with_approvals
+    result = await Runner.run(agent, input, context=ctx, hooks=hooks, session=session, max_turns=max_turns)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run.py", line 355, in run
+    return await runner.run(
+           ^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run.py", line 622, in run
+    return await self._run_impl(starting_agent, input, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run.py", line 1943, in _run_impl
+    turn_result = await model_task
+                  ^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run_internal\run_loop.py", line 986, in preserve_tool_task_cancellation
+    return await awaitable
+           ^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run_internal\run_loop.py", line 3052, in run_single_turn
+    new_response = await get_new_response(
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run_internal\run_loop.py", line 3234, in get_new_response
+    new_response = await get_response_with_retry(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run_internal\model_retry.py", line 637, in get_response_with_retry
+    response = await _await_model_attempt(get_response(), timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run_internal\model_retry.py", line 305, in _await_model_attempt
+    return await awaitable
+           ^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\models\openai_chatcompletions.py", line 284, in get_response
+    response = await self._fetch_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\models\openai_chatcompletions.py", line 808, in _fetch_response
+    ret = await self._get_client().chat.completions.create(**create_kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\openai\resources\chat\completions\completions.py", line 3413, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\openai\_base_client.py", line 2090, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\openai\_base_client.py", line 1875, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.NotFoundError: Error code: 404 - The model `gpt-oss-120b` does not exist or you do not have access to it. Please pass the full model_id including any prefixes.
+2026-12-06 21:13:13,810 | INFO | nexus.mcp_servers.hub | GitHub MCP disabled (set GITHUB_PERSONAL_ACCESS_TOKEN to enable)
+2026-12-06 21:13:19,043 | INFO | nexus.mcp_servers.hub | MCP servers active: filesystem, web_search, database, custom
+2026-12-06 21:14:07,680 | DEBUG | nexus.orchestrator.hooks | agent start: Orchestrator
+2026-12-06 21:14:08,136 | DEBUG | httpcore2.connection | connect_tcp.started host='api.groq.com' port=443 local_address=None timeout=5.0 socket_options=None
+2026-12-06 21:14:08,302 | DEBUG | httpcore2.connection | connect_tcp.complete return_value=<httpcore2._backends.anyio.AnyIOStream object at 0x00000156A5398710>
+2026-12-06 21:14:08,302 | DEBUG | httpcore2.connection | start_tls.started ssl_context=<truststore._api.SSLContext object at 0x00000156A5496FD0> server_hostname='api.groq.com' timeout=5.0
+2026-12-06 21:14:08,536 | DEBUG | httpcore2.connection | start_tls.complete return_value=<httpcore2._backends.anyio.AnyIOStream object at 0x00000156A556BF80>
+2026-12-06 21:14:08,536 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 21:14:08,536 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 21:14:08,536 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-06 21:14:08,536 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 21:14:08,536 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 21:14:08,703 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 400, b'Bad Request', [(b'Date', b'Sun, 06 Dec 2026 16:14:09 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'239'), (b'Connection', b'keep-alive'), (b'Cache-Control', b'private, max-age=0, no-store, no-cache, must-revalidate'), (b'Server', b'cloudflare'), (b'vary', b'Origin'), (b'x-groq-region', b'dmm'), (b'x-request-id', b'req_01m9624p39efqa6rd0ettrfftx'), (b'via', b'1.1 google'), (b'cf-cache-status', b'DYNAMIC'), (b'set-cookie', b'__cf_bm=UYnB6X0Vf4SkgNdaWqut2bDuoVxTPgh0OKJ1H7L22Qg-1796573648.978014-1.0.1.1-m.ObEaYbKSqzJaxTPZqyM.C0GIpo3GUYr7p_9WJMQI.Grw9Mq91TCMASugskmT6_42i7IqEOkGJ4HtkaNpD.ImjfoLTTTaOtPdpaP1lZbN6P.R0lnhyL5UF7vUexdMNp; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=groq.com; Expires=Sun, 06 Dec 2026 16:44:09 GMT'), (b'Strict-Transport-Security', b'max-age=15552000'), (b'CF-RAY', b'a65c94fa187af9f4-MCT'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-06 21:14:08,716 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-06 21:14:08,716 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 21:14:08,716 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 21:14:08,716 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 21:14:08,716 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 21:14:08,716 | ERROR | nexus.orchestrator.system | task 9 failed
+Traceback (most recent call last):
+  File "E:\nexusai\nexus\orchestrator\system.py", line 95, in run_task
+    result = await run_with_approvals(self.team.orchestrator, request, ctx=ctx, approval=self.approval,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\nexus\orchestrator\runner.py", line 21, in run_with_approvals
+    result = await Runner.run(agent, input, context=ctx, hooks=hooks, session=session, max_turns=max_turns)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run.py", line 355, in run
+    return await runner.run(
+           ^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run.py", line 622, in run
+    return await self._run_impl(starting_agent, input, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run.py", line 1943, in _run_impl
+    turn_result = await model_task
+                  ^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run_internal\run_loop.py", line 986, in preserve_tool_task_cancellation
+    return await awaitable
+           ^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run_internal\run_loop.py", line 3052, in run_single_turn
+    new_response = await get_new_response(
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run_internal\run_loop.py", line 3234, in get_new_response
+    new_response = await get_response_with_retry(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run_internal\model_retry.py", line 637, in get_response_with_retry
+    response = await _await_model_attempt(get_response(), timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run_internal\model_retry.py", line 305, in _await_model_attempt
+    return await awaitable
+           ^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\models\openai_chatcompletions.py", line 284, in get_response
+    response = await self._fetch_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\models\openai_chatcompletions.py", line 808, in _fetch_response
+    ret = await self._get_client().chat.completions.create(**create_kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\openai\resources\chat\completions\completions.py", line 3413, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\openai\_base_client.py", line 2090, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\openai\_base_client.py", line 1875, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.BadRequestError: Error code: 400 - invalid JSON schema for tool get_plan_status, tools[8].function.parameters: 'required' present but 'properties' is missing
+2026-12-06 21:14:16,199 | DEBUG | nexus.orchestrator.hooks | agent start: Orchestrator
+2026-12-06 21:14:16,216 | DEBUG | httpcore2.connection | close.started
+2026-12-06 21:14:16,216 | DEBUG | httpcore2.connection | close.complete
+2026-12-06 21:14:16,216 | DEBUG | httpcore2.connection | connect_tcp.started host='api.groq.com' port=443 local_address=None timeout=5.0 socket_options=None
+2026-12-06 21:14:16,349 | DEBUG | httpcore2.connection | connect_tcp.complete return_value=<httpcore2._backends.anyio.AnyIOStream object at 0x00000156A5A21D90>
+2026-12-06 21:14:16,349 | DEBUG | httpcore2.connection | start_tls.started ssl_context=<truststore._api.SSLContext object at 0x00000156A5496FD0> server_hostname='api.groq.com' timeout=5.0
+2026-12-06 21:14:16,482 | DEBUG | httpcore2.connection | start_tls.complete return_value=<httpcore2._backends.anyio.AnyIOStream object at 0x00000156A5A220C0>
+2026-12-06 21:14:16,482 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 21:14:16,482 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 21:14:16,482 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-06 21:14:16,498 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 21:14:16,499 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 21:14:16,666 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 400, b'Bad Request', [(b'Date', b'Sun, 06 Dec 2026 16:14:16 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'239'), (b'Connection', b'keep-alive'), (b'Cache-Control', b'private, max-age=0, no-store, no-cache, must-revalidate'), (b'Server', b'cloudflare'), (b'vary', b'Origin'), (b'x-groq-region', b'dmm'), (b'x-request-id', b'req_01m9624xvter8tw0w9sm9p9c2g'), (b'via', b'1.1 google'), (b'cf-cache-status', b'DYNAMIC'), (b'Strict-Transport-Security', b'max-age=15552000'), (b'CF-RAY', b'a65c952bce71de57-MCT'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-06 21:14:16,666 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-06 21:14:16,666 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 21:14:16,666 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 21:14:16,666 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 21:14:16,666 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 21:14:16,666 | ERROR | nexus.orchestrator.system | task 10 failed
+Traceback (most recent call last):
+  File "E:\nexusai\nexus\orchestrator\system.py", line 95, in run_task
+    result = await run_with_approvals(self.team.orchestrator, request, ctx=ctx, approval=self.approval,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\nexus\orchestrator\runner.py", line 21, in run_with_approvals
+    result = await Runner.run(agent, input, context=ctx, hooks=hooks, session=session, max_turns=max_turns)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run.py", line 355, in run
+    return await runner.run(
+           ^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run.py", line 622, in run
+    return await self._run_impl(starting_agent, input, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run.py", line 1943, in _run_impl
+    turn_result = await model_task
+                  ^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run_internal\run_loop.py", line 986, in preserve_tool_task_cancellation
+    return await awaitable
+           ^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run_internal\run_loop.py", line 3052, in run_single_turn
+    new_response = await get_new_response(
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run_internal\run_loop.py", line 3234, in get_new_response
+    new_response = await get_response_with_retry(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run_internal\model_retry.py", line 637, in get_response_with_retry
+    response = await _await_model_attempt(get_response(), timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run_internal\model_retry.py", line 305, in _await_model_attempt
+    return await awaitable
+           ^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\models\openai_chatcompletions.py", line 284, in get_response
+    response = await self._fetch_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\models\openai_chatcompletions.py", line 808, in _fetch_response
+    ret = await self._get_client().chat.completions.create(**create_kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\openai\resources\chat\completions\completions.py", line 3413, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\openai\_base_client.py", line 2090, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\openai\_base_client.py", line 1875, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.BadRequestError: Error code: 400 - invalid JSON schema for tool get_plan_status, tools[8].function.parameters: 'required' present but 'properties' is missing
+2026-12-06 21:15:26,795 | INFO | nexus.mcp_servers.hub | GitHub MCP disabled (set GITHUB_PERSONAL_ACCESS_TOKEN to enable)
+2026-12-06 21:15:32,680 | INFO | nexus.mcp_servers.hub | MCP servers active: filesystem, web_search, database, custom
+2026-12-06 21:16:12,909 | DEBUG | nexus.orchestrator.hooks | agent start: Orchestrator
+2026-12-06 21:16:13,110 | DEBUG | httpcore2.connection | connect_tcp.started host='api.groq.com' port=443 local_address=None timeout=5.0 socket_options=None
+2026-12-06 21:16:13,260 | DEBUG | httpcore2.connection | connect_tcp.complete return_value=<httpcore2._backends.anyio.AnyIOStream object at 0x0000027148F6FFB0>
+2026-12-06 21:16:13,260 | DEBUG | httpcore2.connection | start_tls.started ssl_context=<truststore._api.SSLContext object at 0x0000027148E8FB50> server_hostname='api.groq.com' timeout=5.0
+2026-12-06 21:16:13,476 | DEBUG | httpcore2.connection | start_tls.complete return_value=<httpcore2._backends.anyio.AnyIOStream object at 0x0000027148D99C10>
+2026-12-06 21:16:13,476 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 21:16:13,476 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 21:16:13,476 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-06 21:16:13,476 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 21:16:13,476 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 21:16:15,460 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Sun, 06 Dec 2026 16:16:15 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Cache-Control', b'private, max-age=0, no-store, no-cache, must-revalidate'), (b'Server', b'cloudflare'), (b'vary', b'Origin'), (b'x-groq-region', b'dmm'), (b'x-ratelimit-limit-requests', b'1000'), (b'x-ratelimit-limit-tokens', b'8000'), (b'x-ratelimit-remaining-requests', b'999'), (b'x-ratelimit-remaining-tokens', b'3450'), (b'x-ratelimit-reset-requests', b'1m26.4s'), (b'x-ratelimit-reset-tokens', b'34.125s'), (b'x-request-id', b'req_01m9628hb7ekxsz5dmfsvbncc4'), (b'via', b'1.1 google'), (b'cf-cache-status', b'DYNAMIC'), (b'set-cookie', b'__cf_bm=Ia1h.x0lZYEKHDglAPOGt5CgIGu__fH.hIFijYZ.0rg-1796573773.928308-1.0.1.1-zQZVGpjikCAN8LU2_jej31Y4LXz1bIkqN2to.cGNwOSYxHczsabGNoCK9NGRQkyVhras7KojAl4MjWVXfRSa2oAuUfMd6bhuA.Xfy.qS6AJg9iEZSdSwcdw.48qI.ucP; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=groq.com; Expires=Sun, 06 Dec 2026 16:46:15 GMT'), (b'Strict-Transport-Security', b'max-age=15552000'), (b'Content-Encoding', b'gzip'), (b'CF-RAY', b'a65c98070811d1ec-MCT'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-06 21:16:15,460 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 21:16:15,460 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 21:16:15,477 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 21:16:15,477 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 21:16:15,477 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 21:16:34,959 | DEBUG | nexus.orchestrator.hooks | agent start: Orchestrator
+2026-12-06 21:16:34,959 | DEBUG | httpcore2.connection | close.started
+2026-12-06 21:16:34,975 | DEBUG | httpcore2.connection | close.complete
+2026-12-06 21:16:34,976 | DEBUG | httpcore2.connection | connect_tcp.started host='api.groq.com' port=443 local_address=None timeout=5.0 socket_options=None
+2026-12-06 21:16:35,110 | DEBUG | httpcore2.connection | connect_tcp.complete return_value=<httpcore2._backends.anyio.AnyIOStream object at 0x0000027148FA07D0>
+2026-12-06 21:16:35,110 | DEBUG | httpcore2.connection | start_tls.started ssl_context=<truststore._api.SSLContext object at 0x0000027148E8FB50> server_hostname='api.groq.com' timeout=5.0
+2026-12-06 21:16:35,694 | DEBUG | httpcore2.connection | start_tls.complete return_value=<httpcore2._backends.anyio.AnyIOStream object at 0x0000027148FA0530>
+2026-12-06 21:16:35,694 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 21:16:35,694 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 21:16:35,694 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-06 21:16:35,694 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 21:16:35,694 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 21:16:36,693 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Sun, 06 Dec 2026 16:16:37 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Cache-Control', b'private, max-age=0, no-store, no-cache, must-revalidate'), (b'Server', b'cloudflare'), (b'vary', b'Origin'), (b'x-groq-region', b'dmm'), (b'x-ratelimit-limit-requests', b'1000'), (b'x-ratelimit-limit-tokens', b'8000'), (b'x-ratelimit-remaining-requests', b'998'), (b'x-ratelimit-remaining-tokens', b'4365'), (b'x-ratelimit-reset-requests', b'2m52.8s'), (b'x-ratelimit-reset-tokens', b'27.262s'), (b'x-request-id', b'req_01m96295t8e8s8qfwzszn6qmav'), (b'via', b'1.1 google'), (b'cf-cache-status', b'DYNAMIC'), (b'Strict-Transport-Security', b'max-age=15552000'), (b'Content-Encoding', b'gzip'), (b'CF-RAY', b'a65c9891ece4f9e5-MCT'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-06 21:16:36,693 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 21:16:36,693 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 21:16:36,693 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 21:16:36,693 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 21:16:36,693 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 21:19:04,336 | DEBUG | nexus.orchestrator.hooks | agent start: Orchestrator
+2026-12-06 21:19:04,352 | DEBUG | httpcore2.connection | close.started
+2026-12-06 21:19:04,352 | DEBUG | httpcore2.connection | close.complete
+2026-12-06 21:19:04,352 | DEBUG | httpcore2.connection | connect_tcp.started host='api.groq.com' port=443 local_address=None timeout=5.0 socket_options=None
+2026-12-06 21:19:04,469 | DEBUG | httpcore2.connection | connect_tcp.complete return_value=<httpcore2._backends.anyio.AnyIOStream object at 0x0000027148FA1F70>
+2026-12-06 21:19:04,469 | DEBUG | httpcore2.connection | start_tls.started ssl_context=<truststore._api.SSLContext object at 0x0000027148E8FB50> server_hostname='api.groq.com' timeout=5.0
+2026-12-06 21:19:04,586 | DEBUG | httpcore2.connection | start_tls.complete return_value=<httpcore2._backends.anyio.AnyIOStream object at 0x0000027148FA1B50>
+2026-12-06 21:19:04,586 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 21:19:04,586 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 21:19:04,586 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-06 21:19:04,586 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 21:19:04,586 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 21:19:05,752 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Sun, 06 Dec 2026 16:19:06 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Cache-Control', b'private, max-age=0, no-store, no-cache, must-revalidate'), (b'Server', b'cloudflare'), (b'vary', b'Origin'), (b'x-groq-region', b'dmm'), (b'x-ratelimit-limit-requests', b'1000'), (b'x-ratelimit-limit-tokens', b'8000'), (b'x-ratelimit-remaining-requests', b'998'), (b'x-ratelimit-remaining-tokens', b'5895'), (b'x-ratelimit-reset-requests', b'2m52.8s'), (b'x-ratelimit-reset-tokens', b'15.787s'), (b'x-request-id', b'req_01m962dq76ekzsf7bmayzns1nf'), (b'via', b'1.1 google'), (b'cf-cache-status', b'DYNAMIC'), (b'Strict-Transport-Security', b'max-age=15552000'), (b'Content-Encoding', b'gzip'), (b'CF-RAY', b'a65c9c347944f9f2-MCT'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-06 21:19:05,752 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 21:19:05,752 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 21:19:05,752 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 21:19:05,752 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 21:19:05,752 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 21:19:05,909 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 21:19:05,910 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 21:19:05,910 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-06 21:19:05,911 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 21:19:05,911 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 21:19:06,819 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 400, b'Bad Request', [(b'Date', b'Sun, 06 Dec 2026 16:19:07 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'707'), (b'Connection', b'keep-alive'), (b'Cache-Control', b'private, max-age=0, no-store, no-cache, must-revalidate'), (b'Server', b'cloudflare'), (b'vary', b'Origin'), (b'x-groq-region', b'dmm'), (b'x-ratelimit-limit-requests', b'1000'), (b'x-ratelimit-limit-tokens', b'8000'), (b'x-ratelimit-remaining-requests', b'997'), (b'x-ratelimit-remaining-tokens', b'3582'), (b'x-ratelimit-reset-requests', b'4m19.2s'), (b'x-ratelimit-reset-tokens', b'33.134s'), (b'x-request-id', b'req_01m962drfyewbsjx6rnq4rvdkg'), (b'via', b'1.1 google'), (b'cf-cache-status', b'DYNAMIC'), (b'Strict-Transport-Security', b'max-age=15552000'), (b'CF-RAY', b'a65c9c3cabebf9f2-MCT'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-06 21:19:06,819 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-06 21:19:06,836 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 21:19:06,836 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 21:19:06,836 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 21:19:06,836 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 21:19:06,836 | ERROR | nexus.orchestrator.system | task 13 failed
+Traceback (most recent call last):
+  File "E:\nexusai\nexus\orchestrator\system.py", line 95, in run_task
+    result = await run_with_approvals(self.team.orchestrator, request, ctx=ctx, approval=self.approval,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\nexus\orchestrator\runner.py", line 21, in run_with_approvals
+    result = await Runner.run(agent, input, context=ctx, hooks=hooks, session=session, max_turns=max_turns)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run.py", line 355, in run
+    return await runner.run(
+           ^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run.py", line 622, in run
+    return await self._run_impl(starting_agent, input, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run.py", line 1945, in _run_impl
+    turn_result = await run_single_turn(
+                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run_internal\run_loop.py", line 3052, in run_single_turn
+    new_response = await get_new_response(
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run_internal\run_loop.py", line 3234, in get_new_response
+    new_response = await get_response_with_retry(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run_internal\model_retry.py", line 637, in get_response_with_retry
+    response = await _await_model_attempt(get_response(), timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run_internal\model_retry.py", line 305, in _await_model_attempt
+    return await awaitable
+           ^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\models\openai_chatcompletions.py", line 284, in get_response
+    response = await self._fetch_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\models\openai_chatcompletions.py", line 808, in _fetch_response
+    ret = await self._get_client().chat.completions.create(**create_kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\openai\resources\chat\completions\completions.py", line 3413, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\openai\_base_client.py", line 2090, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\openai\_base_client.py", line 1875, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.BadRequestError: Error code: 400 - Tool call validation failed: tool call validation failed: attempted to call tool 'research_agent' which was not in request.tools
+2026-12-06 21:19:27,732 | DEBUG | nexus.orchestrator.hooks | agent start: Orchestrator
+2026-12-06 21:19:27,751 | DEBUG | httpcore2.connection | close.started
+2026-12-06 21:19:27,751 | DEBUG | httpcore2.connection | close.complete
+2026-12-06 21:19:27,751 | DEBUG | httpcore2.connection | connect_tcp.started host='api.groq.com' port=443 local_address=None timeout=5.0 socket_options=None
+2026-12-06 21:19:27,901 | DEBUG | httpcore2.connection | connect_tcp.complete return_value=<httpcore2._backends.anyio.AnyIOStream object at 0x0000027148FF2F90>
+2026-12-06 21:19:27,901 | DEBUG | httpcore2.connection | start_tls.started ssl_context=<truststore._api.SSLContext object at 0x0000027148E8FB50> server_hostname='api.groq.com' timeout=5.0
+2026-12-06 21:19:28,061 | DEBUG | httpcore2.connection | start_tls.complete return_value=<httpcore2._backends.anyio.AnyIOStream object at 0x0000027148FF2F00>
+2026-12-06 21:19:28,062 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 21:19:28,062 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 21:19:28,062 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-06 21:19:28,062 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 21:19:28,062 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 21:19:29,072 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Sun, 06 Dec 2026 16:19:29 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Cache-Control', b'private, max-age=0, no-store, no-cache, must-revalidate'), (b'Server', b'cloudflare'), (b'vary', b'Origin'), (b'x-groq-region', b'dmm'), (b'x-ratelimit-limit-requests', b'1000'), (b'x-ratelimit-limit-tokens', b'8000'), (b'x-ratelimit-remaining-requests', b'996'), (b'x-ratelimit-remaining-tokens', b'4145'), (b'x-ratelimit-reset-requests', b'5m45.6s'), (b'x-ratelimit-reset-tokens', b'28.912s'), (b'x-request-id', b'req_01m962ee7ve3asnbdas3pwx87b'), (b'via', b'1.1 google'), (b'cf-cache-status', b'DYNAMIC'), (b'Strict-Transport-Security', b'max-age=15552000'), (b'Content-Encoding', b'gzip'), (b'CF-RAY', b'a65c9cc719cbd1f0-MCT'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-06 21:19:29,073 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 21:19:29,073 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 21:19:29,074 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 21:19:29,074 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 21:19:29,074 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 21:19:29,100 | DEBUG | nexus.orchestrator.hooks | agent start: Research Agent
+2026-12-06 21:19:29,199 | DEBUG | httpcore2.connection | connect_tcp.started host='api.groq.com' port=443 local_address=None timeout=5.0 socket_options=None
+2026-12-06 21:19:29,366 | DEBUG | httpcore2.connection | connect_tcp.complete return_value=<httpcore2._backends.anyio.AnyIOStream object at 0x000002714A47A240>
+2026-12-06 21:19:29,366 | DEBUG | httpcore2.connection | start_tls.started ssl_context=<truststore._api.SSLContext object at 0x0000027148E8CBD0> server_hostname='api.groq.com' timeout=5.0
+2026-12-06 21:19:29,516 | DEBUG | httpcore2.connection | start_tls.complete return_value=<httpcore2._backends.anyio.AnyIOStream object at 0x000002714A47A360>
+2026-12-06 21:19:29,516 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 21:19:29,532 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 21:19:29,532 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-06 21:19:29,533 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 21:19:29,533 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 21:19:29,716 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 400, b'Bad Request', [(b'Date', b'Sun, 06 Dec 2026 16:19:30 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'277'), (b'Connection', b'keep-alive'), (b'Cache-Control', b'private, max-age=0, no-store, no-cache, must-revalidate'), (b'Server', b'cloudflare'), (b'vary', b'Origin'), (b'x-groq-region', b'dmm'), (b'x-request-id', b'req_01m962efjzencanyehvtzgmsaa'), (b'via', b'1.1 google'), (b'cf-cache-status', b'DYNAMIC'), (b'set-cookie', b'__cf_bm=byCg7SElEM91.3MEFDfcudjSQFm6nz.hXOVDQ.alUSU-1796573969.9888358-1.0.1.1-6iYulevAqiNOGZ3zNqfdskqpTQ3cyi9boXJxezj.ijUMniUiFVxCAtJFiXaoz_NlrrDGV6WBsaOl_Mklx_CTpKjRMydxwOYAjUXQh53fS9ia7HTWlfLu1rsj2ACaj5Wt; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=groq.com; Expires=Sun, 06 Dec 2026 16:49:30 GMT'), (b'Strict-Transport-Security', b'max-age=15552000'), (b'CF-RAY', b'a65c9cd06904f9d3-MCT'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-06 21:19:29,716 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-06 21:19:29,716 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 21:19:29,716 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 21:19:29,716 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 21:19:29,716 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 21:19:29,801 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 21:19:29,801 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 21:19:29,801 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-06 21:19:29,801 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 21:19:29,801 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 21:19:30,850 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Sun, 06 Dec 2026 16:19:31 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Cache-Control', b'private, max-age=0, no-store, no-cache, must-revalidate'), (b'Server', b'cloudflare'), (b'vary', b'Origin'), (b'x-groq-region', b'dmm'), (b'x-ratelimit-limit-requests', b'1000'), (b'x-ratelimit-limit-tokens', b'8000'), (b'x-ratelimit-remaining-requests', b'995'), (b'x-ratelimit-remaining-tokens', b'3028'), (b'x-ratelimit-reset-requests', b'7m12s'), (b'x-ratelimit-reset-tokens', b'37.29s'), (b'x-request-id', b'req_01m962eftqeyyv0nm1qn5zahjy'), (b'via', b'1.1 google'), (b'cf-cache-status', b'DYNAMIC'), (b'Strict-Transport-Security', b'max-age=15552000'), (b'Content-Encoding', b'gzip'), (b'CF-RAY', b'a65c9cd1fa49d1f0-MCT'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-06 21:19:30,850 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 21:19:30,850 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 21:19:30,850 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 21:19:30,850 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 21:19:30,850 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 21:19:31,200 | DEBUG | nexus.orchestrator.hooks | agent start: Research Agent
+2026-12-06 21:19:31,216 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 21:19:31,216 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 21:19:31,216 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-06 21:19:31,216 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 21:19:31,216 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 21:19:31,399 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 400, b'Bad Request', [(b'Date', b'Sun, 06 Dec 2026 16:19:31 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'277'), (b'Connection', b'keep-alive'), (b'Cache-Control', b'private, max-age=0, no-store, no-cache, must-revalidate'), (b'Server', b'cloudflare'), (b'vary', b'Origin'), (b'x-groq-region', b'dmm'), (b'x-request-id', b'req_01m962eh7cee3v58cy2jb01e86'), (b'via', b'1.1 google'), (b'cf-cache-status', b'DYNAMIC'), (b'Strict-Transport-Security', b'max-age=15552000'), (b'CF-RAY', b'a65c9cdaec4cf9d3-MCT'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-06 21:19:31,399 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-06 21:19:31,399 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 21:19:31,399 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 21:19:31,399 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 21:19:31,414 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 21:19:31,466 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 21:19:31,466 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 21:19:31,466 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-06 21:19:31,466 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 21:19:31,466 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 21:19:31,682 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 429, b'Too Many Requests', [(b'Date', b'Sun, 06 Dec 2026 16:19:31 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'380'), (b'Connection', b'keep-alive'), (b'Cache-Control', b'private, max-age=0, no-store, no-cache, must-revalidate'), (b'retry-after', b'15'), (b'Server', b'cloudflare'), (b'vary', b'Origin'), (b'x-groq-region', b'dmm'), (b'x-ratelimit-limit-requests', b'1000'), (b'x-ratelimit-limit-tokens', b'8000'), (b'x-ratelimit-remaining-requests', b'995'), (b'x-ratelimit-remaining-tokens', b'3107'), (b'x-ratelimit-reset-requests', b'7m12s'), (b'x-ratelimit-reset-tokens', b'36.697s'), (b'x-request-id', b'req_01m962ehf1e1ybct85m55btrhg'), (b'via', b'1.1 google'), (b'cf-cache-status', b'DYNAMIC'), (b'Strict-Transport-Security', b'max-age=15552000'), (b'CF-RAY', b'a65c9cdc7a8ad1f0-MCT'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-06 21:19:31,684 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-06 21:19:31,684 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 21:19:31,684 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 21:19:31,684 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 21:19:31,684 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 21:19:46,686 | DEBUG | httpcore2.connection | close.started
+2026-12-06 21:19:46,686 | DEBUG | httpcore2.connection | close.complete
+2026-12-06 21:19:46,687 | DEBUG | httpcore2.connection | connect_tcp.started host='api.groq.com' port=443 local_address=None timeout=5.0 socket_options=None
+2026-12-06 21:19:46,800 | DEBUG | httpcore2.connection | connect_tcp.complete return_value=<httpcore2._backends.anyio.AnyIOStream object at 0x000002714A47B050>
+2026-12-06 21:19:46,800 | DEBUG | httpcore2.connection | start_tls.started ssl_context=<truststore._api.SSLContext object at 0x0000027148E8FB50> server_hostname='api.groq.com' timeout=5.0
+2026-12-06 21:19:46,929 | DEBUG | httpcore2.connection | start_tls.complete return_value=<httpcore2._backends.anyio.AnyIOStream object at 0x0000027148FA0290>
+2026-12-06 21:19:46,930 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 21:19:46,930 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 21:19:46,930 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-06 21:19:46,931 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 21:19:46,931 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 21:19:48,250 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 400, b'Bad Request', [(b'Date', b'Sun, 06 Dec 2026 16:19:48 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'336'), (b'Connection', b'keep-alive'), (b'Cache-Control', b'private, max-age=0, no-store, no-cache, must-revalidate'), (b'Server', b'cloudflare'), (b'vary', b'Origin'), (b'x-groq-region', b'dmm'), (b'x-ratelimit-limit-requests', b'1000'), (b'x-ratelimit-limit-tokens', b'8000'), (b'x-ratelimit-remaining-requests', b'994'), (b'x-ratelimit-remaining-tokens', b'2183'), (b'x-ratelimit-reset-requests', b'8m38.4s'), (b'x-ratelimit-reset-tokens', b'43.627s'), (b'x-request-id', b'req_01m962f0s2ecrt1fe4a5qwvqrg'), (b'via', b'1.1 google'), (b'cf-cache-status', b'DYNAMIC'), (b'Strict-Transport-Security', b'max-age=15552000'), (b'CF-RAY', b'a65c9d3d0f5bd1e4-MCT'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-06 21:19:48,250 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-06 21:19:48,250 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 21:19:48,250 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 21:19:48,250 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 21:19:48,250 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 21:19:48,250 | ERROR | nexus.orchestrator.system | task 14 failed
+Traceback (most recent call last):
+  File "E:\nexusai\nexus\orchestrator\system.py", line 95, in run_task
+    result = await run_with_approvals(self.team.orchestrator, request, ctx=ctx, approval=self.approval,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\nexus\orchestrator\runner.py", line 21, in run_with_approvals
+    result = await Runner.run(agent, input, context=ctx, hooks=hooks, session=session, max_turns=max_turns)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run.py", line 355, in run
+    return await runner.run(
+           ^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run.py", line 622, in run
+    return await self._run_impl(starting_agent, input, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run.py", line 1945, in _run_impl
+    turn_result = await run_single_turn(
+                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run_internal\run_loop.py", line 3052, in run_single_turn
+    new_response = await get_new_response(
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run_internal\run_loop.py", line 3234, in get_new_response
+    new_response = await get_response_with_retry(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run_internal\model_retry.py", line 637, in get_response_with_retry
+    response = await _await_model_attempt(get_response(), timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\run_internal\model_retry.py", line 305, in _await_model_attempt
+    return await awaitable
+           ^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\models\openai_chatcompletions.py", line 284, in get_response
+    response = await self._fetch_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\agents\models\openai_chatcompletions.py", line 808, in _fetch_response
+    ret = await self._get_client().chat.completions.create(**create_kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\openai\resources\chat\completions\completions.py", line 3413, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\openai\_base_client.py", line 2090, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\nexusai\.venv\Lib\site-packages\openai\_base_client.py", line 1875, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.BadRequestError: Error code: 400 - Tool call validation failed: tool call validation failed: attempted to call tool 'web_research_agent' which was not in request.tools
+2026-12-06 21:22:04,886 | DEBUG | nexus.orchestrator.hooks | agent start: Orchestrator
+2026-12-06 21:22:04,896 | DEBUG | httpcore2.connection | close.started
+2026-12-06 21:22:04,896 | DEBUG | httpcore2.connection | close.complete
+2026-12-06 21:22:04,896 | DEBUG | httpcore2.connection | connect_tcp.started host='api.groq.com' port=443 local_address=None timeout=5.0 socket_options=None
+2026-12-06 21:22:05,011 | DEBUG | httpcore2.connection | connect_tcp.complete return_value=<httpcore2._backends.anyio.AnyIOStream object at 0x000002714A39E270>
+2026-12-06 21:22:05,011 | DEBUG | httpcore2.connection | start_tls.started ssl_context=<truststore._api.SSLContext object at 0x0000027148E8FB50> server_hostname='api.groq.com' timeout=5.0
+2026-12-06 21:22:05,127 | DEBUG | httpcore2.connection | start_tls.complete return_value=<httpcore2._backends.anyio.AnyIOStream object at 0x0000027148DEF0E0>
+2026-12-06 21:22:05,127 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 21:22:05,127 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 21:22:05,127 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-06 21:22:05,127 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 21:22:05,127 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 21:22:06,081 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Sun, 06 Dec 2026 16:22:06 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Cache-Control', b'private, max-age=0, no-store, no-cache, must-revalidate'), (b'Server', b'cloudflare'), (b'vary', b'Origin'), (b'x-groq-region', b'dmm'), (b'x-ratelimit-limit-requests', b'1000'), (b'x-ratelimit-limit-tokens', b'8000'), (b'x-ratelimit-remaining-requests', b'994'), (b'x-ratelimit-remaining-tokens', b'3859'), (b'x-ratelimit-reset-requests', b'8m38.4s'), (b'x-ratelimit-reset-tokens', b'31.057s'), (b'x-request-id', b'req_01m962k7h5eq28n97mtpmhnr92'), (b'via', b'1.1 google'), (b'cf-cache-status', b'DYNAMIC'), (b'Strict-Transport-Security', b'max-age=15552000'), (b'Content-Encoding', b'gzip'), (b'CF-RAY', b'a65ca09cebb5fa00-MCT'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-06 21:22:06,081 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 21:22:06,082 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 21:22:06,084 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 21:22:06,084 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 21:22:06,084 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 21:23:06,024 | DEBUG | nexus.orchestrator.hooks | agent start: Orchestrator
+2026-12-06 21:23:06,041 | DEBUG | httpcore2.connection | close.started
+2026-12-06 21:23:06,041 | DEBUG | httpcore2.connection | close.complete
+2026-12-06 21:23:06,041 | DEBUG | httpcore2.connection | connect_tcp.started host='api.groq.com' port=443 local_address=None timeout=5.0 socket_options=None
+2026-12-06 21:23:06,391 | DEBUG | httpcore2.connection | connect_tcp.complete return_value=<httpcore2._backends.anyio.AnyIOStream object at 0x0000027148EB6E10>
+2026-12-06 21:23:06,391 | DEBUG | httpcore2.connection | start_tls.started ssl_context=<truststore._api.SSLContext object at 0x0000027148E8FB50> server_hostname='api.groq.com' timeout=5.0
+2026-12-06 21:23:06,524 | DEBUG | httpcore2.connection | start_tls.complete return_value=<httpcore2._backends.anyio.AnyIOStream object at 0x0000027148EB7440>
+2026-12-06 21:23:06,524 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 21:23:06,524 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 21:23:06,524 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-06 21:23:06,524 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 21:23:06,524 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 21:23:07,559 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Sun, 06 Dec 2026 16:23:07 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Cache-Control', b'private, max-age=0, no-store, no-cache, must-revalidate'), (b'Server', b'cloudflare'), (b'vary', b'Origin'), (b'x-groq-region', b'dmm'), (b'x-ratelimit-limit-requests', b'1000'), (b'x-ratelimit-limit-tokens', b'8000'), (b'x-ratelimit-remaining-requests', b'993'), (b'x-ratelimit-remaining-tokens', b'5889'), (b'x-ratelimit-reset-requests', b'10m4.8s'), (b'x-ratelimit-reset-tokens', b'15.832s'), (b'x-request-id', b'req_01m962n3fme4mtvg5a3m08bkjc'), (b'via', b'1.1 google'), (b'cf-cache-status', b'DYNAMIC'), (b'Strict-Transport-Security', b'max-age=15552000'), (b'Content-Encoding', b'gzip'), (b'CF-RAY', b'a65ca21c9afcf9d7-MCT'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-06 21:23:07,574 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 21:23:07,575 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 21:23:07,578 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 21:23:07,578 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 21:23:07,579 | DEBUG | httpcore2.http11 | response_closed.complete
+2026-12-06 21:23:34,066 | DEBUG | nexus.orchestrator.hooks | agent start: Orchestrator
+2026-12-06 21:23:34,078 | DEBUG | httpcore2.connection | close.started
+2026-12-06 21:23:34,078 | DEBUG | httpcore2.connection | close.complete
+2026-12-06 21:23:34,078 | DEBUG | httpcore2.connection | connect_tcp.started host='api.groq.com' port=443 local_address=None timeout=5.0 socket_options=None
+2026-12-06 21:23:34,209 | DEBUG | httpcore2.connection | connect_tcp.complete return_value=<httpcore2._backends.anyio.AnyIOStream object at 0x0000027148EC7440>
+2026-12-06 21:23:34,209 | DEBUG | httpcore2.connection | start_tls.started ssl_context=<truststore._api.SSLContext object at 0x0000027148E8FB50> server_hostname='api.groq.com' timeout=5.0
+2026-12-06 21:23:34,326 | DEBUG | httpcore2.connection | start_tls.complete return_value=<httpcore2._backends.anyio.AnyIOStream object at 0x0000027148EC60F0>
+2026-12-06 21:23:34,326 | DEBUG | httpcore2.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-12-06 21:23:34,326 | DEBUG | httpcore2.http11 | send_request_headers.complete
+2026-12-06 21:23:34,326 | DEBUG | httpcore2.http11 | send_request_body.started request=<Request [b'POST']>
+2026-12-06 21:23:34,326 | DEBUG | httpcore2.http11 | send_request_body.complete
+2026-12-06 21:23:34,326 | DEBUG | httpcore2.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-12-06 21:23:40,858 | DEBUG | httpcore2.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Sun, 06 Dec 2026 16:23:41 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Cache-Control', b'private, max-age=0, no-store, no-cache, must-revalidate'), (b'Server', b'cloudflare'), (b'vary', b'Origin'), (b'x-groq-region', b'dmm'), (b'x-ratelimit-limit-requests', b'1000'), (b'x-ratelimit-limit-tokens', b'8000'), (b'x-ratelimit-remaining-requests', b'992'), (b'x-ratelimit-remaining-tokens', b'5698'), (b'x-ratelimit-reset-requests', b'11m31.2s'), (b'x-ratelimit-reset-tokens', b'17.265s'), (b'x-request-id', b'req_01m962nym5ekvsx5nv4t2594c6'), (b'via', b'1.1 google'), (b'cf-cache-status', b'DYNAMIC'), (b'Strict-Transport-Security', b'max-age=15552000'), (b'Content-Encoding', b'gzip'), (b'CF-RAY', b'a65ca2ca4990f9e3-MCT'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-06 21:23:40,858 | INFO | httpx2 | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 21:23:40,858 | DEBUG | httpcore2.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-12-06 21:23:40,858 | DEBUG | httpcore2.http11 | receive_response_body.complete
+2026-12-06 21:23:40,858 | DEBUG | httpcore2.http11 | response_closed.started
+2026-12-06 21:23:40,858 | DEBUG | httpcore2.http11 | response_closed.complete
