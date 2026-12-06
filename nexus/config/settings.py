@@ -14,12 +14,12 @@ ROOT = Path(__file__).resolve().parents[2]
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=ROOT / ".env", env_file_encoding="utf-8", extra="ignore")
 
-    provider: Literal["openai", "groq"] = Field(default="openai", alias="NEXUS_PROVIDER")
+    provider: Literal["openai", "groq"] = Field(default="groq", alias="NEXUS_PROVIDER")
     openai_api_key: str = Field(default="", alias="OPENAI_API_KEY")
     groq_api_key: str = Field(default="", alias="GROQ_API_KEY")
     groq_base_url: str = Field(default="https://api.groq.com/openai/v1", alias="GROQ_BASE_URL")
-    model: str = Field(default="gpt-6.2-sol", alias="NEXUS_MODEL")
-    fast_model: str = Field(default="gpt-5.6-terra", alias="NEXUS_FAST_MODEL")
+    model: str = Field(default="openai/gpt-oss-120b", alias="NEXUS_MODEL")
+    fast_model: str = Field(default="openai/gpt-oss-20b", alias="NEXUS_FAST_MODEL")
 
     workspace: Path = Field(default=ROOT / "workspace", alias="NEXUS_WORKSPACE")
     db_path: Path = Field(default=ROOT / "data" / "nexus.db", alias="NEXUS_DB_PATH")

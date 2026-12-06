@@ -73,10 +73,12 @@ python -m nexus doctor                                     # checks provider, mo
 
 Requires Python 3.10+ (tested on 3.12). Node is **not** needed.
 
-The default provider is OpenAI. To use Groq, set `NEXUS_PROVIDER=groq`, add your `GROQ_API_KEY`, and set
-`NEXUS_MODEL` and `NEXUS_FAST_MODEL` to model IDs available in your Groq account. The Groq provider uses its
-OpenAI-compatible Chat Completions API; OpenAI remains the default. Optional vector memory still requires
-`OPENAI_API_KEY` because embeddings are provided by OpenAI.
+The default provider is Groq (`openai/gpt-oss-120b` for the main model and `openai/gpt-oss-20b` for the fast model).
+Set `GROQ_API_KEY` in your environment; on Railway, add it under the service's Variables, along with
+`NEXUS_PROVIDER=groq`. Override `NEXUS_MODEL` and `NEXUS_FAST_MODEL` with model IDs available to your Groq account
+if needed. The Groq provider uses its OpenAI-compatible Chat Completions API. To use OpenAI instead, set
+`NEXUS_PROVIDER=openai` and configure `OPENAI_API_KEY`, `NEXUS_MODEL`, and `NEXUS_FAST_MODEL`. Optional vector
+memory still requires `OPENAI_API_KEY` because embeddings are provided by OpenAI.
 
 ## Run
 

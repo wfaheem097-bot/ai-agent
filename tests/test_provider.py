@@ -7,6 +7,14 @@ from nexus.orchestrator import system as system_module
 from nexus.orchestrator.system import NexusSystem
 
 
+def test_default_provider_uses_groq_models():
+    settings = Settings(_env_file=None)
+
+    assert settings.provider == "groq"
+    assert settings.model == "openai/gpt-oss-120b"
+    assert settings.fast_model == "openai/gpt-oss-20b"
+
+
 @pytest.mark.asyncio
 async def test_groq_provider_configures_chat_completions_client(monkeypatch, tmp_path):
     settings = Settings(
