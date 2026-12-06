@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NexusAI · Multi-Agent Workspace</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side" aria-label="Agents">
+    <div class="brand"><span class="logo">N</span><div><b>NexusAI</b><small id="models">connecting…</small></div></div>
+    <button class="btn primary wide" id="newBtn">+ New session</button>
+    <h6>Agent team</h6>
+    <ul id="agents" class="agents"></ul>
+    <h6>MCP servers <button class="link" id="reconnect" title="Retry failed servers">retry</button></h6>
+    <ul id="servers" class="servers"></ul>
+  </aside>
+
+  <main class="main">
+    <header class="top">
+      <div><h1 id="title">New session</h1><small id="sessionId"></small></div>
+      <span class="pill" id="status"><i></i><span>Idle</span></span>
+    </header>
+    <section id="feed" class="feed" aria-live="polite">
+      <div class="empty" id="empty">
+        <h2>What should the team work on?</h2>
+        <p>The orchestrator plans, delegates to specialists in parallel, and a QA agent checks the result.</p>
+        <div class="chips" id="chips"></div>
+      </div>
+    </section>
+    <form class="composer" id="form">
+      <fieldset id="agentOptions" class="agent-options">
+        <legend>Free task agents (optional)</legend>
+        <label><input type="checkbox" name="selectedAgent" value="coding_agent"> Coding</label>
+        <label><input type="checkbox" name="selectedAgent" value="research_agent"> Research</label>
+        <label><input type="checkbox" name="selectedAgent" value="data_analyst_agent"> Analytics</label>
+        <small>Leave all unchecked to let the orchestrator choose.</small>
+      </fieldset>
+      <div class="composer-controls">
+        <select id="workflow" aria-label="Mode"><option value="">Free task</option></select>
+        <textarea id="input" rows="1" placeholder="Describe a task… (Enter to send, Shift+Enter for new line)"></textarea>
+        <button class="btn primary" id="send" type="submit">Run</button>
+      </div>
+    </form>
+  </main>
+
+  <aside class="rail" aria-label="Activity">
+    <nav class="tabs"><button class="on" data-tab="activity">Activity</button><button data-tab="history">History</button></nav>
+    <ol id="activity" class="activity"><li class="muted">Agent activity appears here live.</li></ol>
+    <ul id="history" class="history" hidden></ul>
+  </aside>
+</div>
+
+<dialog id="approval">
+  <form method="dialog">
+    <h3>Approval required</h3>
+    <p id="apWho"></p>
+    <pre id="apArgs"></pre>
+    <div class="row">
+      <button class="btn danger" value="reject">Reject</button>
+      <button class="btn" value="always">Always allow this tool</button>
+      <button class="btn primary" value="approve">Approve</button>
+    </div>
+  </form>
+</dialog>
+<div id="toast" class="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
