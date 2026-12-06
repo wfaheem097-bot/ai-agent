@@ -157,6 +157,30 @@ $('#input').addEventListener('input', autosize);
 $('#input').addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey) submit(e); });
 $('#form').addEventListener('submit', submit);
 
+// ---- responsive navigation panels
+const mobilePanelButtons = { agents: $('#agentsToggle'), activity: $('#activityToggle') };
+const panelBackdrop = $('#panelBackdrop');
+function closeMobilePanels() {
+  document.body.classList.remove('panel-open-agents', 'panel-open-activity');
+  Object.values(mobilePanelButtons).forEach(button => button.setAttribute('aria-expanded', 'false'));
+  panelBackdrop.hidden = true;
+}
+Object.entries(mobilePanelButtons).forEach(([name, button]) => {
+  button.addEventListener('click', () => {
+    const wasOpen = document.body.classList.contains(`panel-open-${name}`);
+    closeMobilePanels();
+    if (!wasOpen) {
+      document.body.classList.add(`panel-open-${name}`);
+      button.setAttribute('aria-expanded', 'true');
+      panelBackdrop.hidden = false;
+    }
+  });
+});
+panelBackdrop.addEventListener('click', closeMobilePanels);
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') closeMobilePanels();
+});
+
 // ---- init
 (async () => {
   localStorage.setItem('nx_session', state.session); $('#sessionId').textContent = 'Session ' + state.session;
