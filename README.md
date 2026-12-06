@@ -90,6 +90,9 @@ python -m nexus --session projectA                # conversation memory persists
 uvicorn nexus.api:app --port 8000                 # optional API (no UI); sensitive actions are denied unless NEXUS_AUTO_APPROVE=true
 ```
 
+Railway/Railpack uses `railpack.json` to start the API on the platform-provided `PORT`. The API has no
+authentication, so add an authentication layer before exposing it publicly.
+
 Interactive commands: `/help /workflows /workflow <name> <arg> /servers /history /session [id] /new /quit`.
 
 Example tasks:
