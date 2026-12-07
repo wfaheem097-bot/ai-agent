@@ -15,6 +15,27 @@ def test_default_provider_uses_groq_models():
     assert settings.fast_model == "openai/gpt-oss-20b"
 
 
+def test_provider_error_message_for_http_413():
+    class TooLargeError(Exception):
+        status_code = 413
+
+    message = system_module._provider_error_message(TooLargeError())
+
+    assert message is not None
+    assert "HTTP 413" in message
+    assert "new session" in message
+
+
+def test_provider_error_message_for_http_429():
+    class RateLimitError(Exception):
+        status_code = 429
+
+    message = system_module._provider_error_message(RateLimitError())
+
+    assert message is not None
+    assert "HTTP 429" in message
+
+
 @pytest.mark.asyncio
 async def test_groq_provider_configures_chat_completions_client(monkeypatch, tmp_path):
     settings = Settings(

@@ -30,6 +30,26 @@ from nexus.orchestrator.runner import run_with_approvals
 log = logging.getLogger(__name__)
 
 
+def _provider_error_message(error: Exception) -> Optional[str]:
+    status_code = getattr(error, "status_code", None)
+    if status_code is None:
+        response = getattr(error, "response", None)
+        status_code = getattr(response, "status_code", None)
+
+    if status_code == 413:
+        return (
+            "The model provider rejected this request as too large (HTTP 413). "
+            "Start a new session, split the task into smaller requests, or reduce accumulated session history. "
+            "If the limit continues, switch to a smaller model or upgrade the provider account."
+        )
+    if status_code == 429:
+        return (
+            "The model provider is temporarily rate-limited (HTTP 429). "
+            "Wait a moment and retry, or check the provider account rate-limit and billing settings."
+        )
+    return None
+
+
 @dataclass
 class TaskResult:
     task_id: int
@@ -131,5 +151,7 @@ class NexusSystem:
             return TaskResult(task.id, msg, ok=False)
         except Exception as e:
             log.exception("task %s failed", task.id)
-            self.history.fail(task.id, f"{type(e).__name__}: {e}")
-            return TaskResult(task.id, f"Task failed: {type(e).__name__}: {e}", ok=False)
+            provider_message = _provider_error_message(e)
+            msg = provider_message or f"{type(e).__name__}: {e}"
+            self.history.fail(task.id, msg)
+            return TaskResult(task.id, f"Task failed: {msg}", ok=False)
